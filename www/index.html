@@ -45,11 +45,7 @@ a{color:inherit}
 /* ---------- Ce soir : bandeau bordeaux + ticket ---------- */
 .hero{margin:0 -18px;padding:6px 18px 22px;background:var(--wine);color:var(--cream);border-radius:0 0 26px 26px}
 .kicker{color:var(--gold);font-size:14px;font-weight:600;margin:0 0 2px}
-.hero h1{font-size:clamp(24px,6.6vw,34px);font-weight:800;color:#fff}
-.hchips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -18px 16px;padding:0 18px}
-.hchips::-webkit-scrollbar{display:none}
-.hero .chip{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.16);color:var(--cream)}
-.hero .chip[aria-pressed=true]{background:var(--cream);border-color:var(--cream);color:var(--wine)}
+.hero h1{font-size:clamp(24px,6.6vw,34px);font-weight:800;color:#fff;margin-bottom:16px}
 
 .ticket{position:relative;background:var(--cream);color:#1d0b10;border-radius:16px;display:grid;grid-template-columns:minmax(0,1fr) 54px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .ticket::before,.ticket::after{content:"";position:absolute;right:42px;width:24px;height:24px;border-radius:50%;background:var(--wine)}
@@ -89,17 +85,32 @@ a{color:inherit}
 .hscroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px;scroll-snap-type:x proximity}
 .hscroll::-webkit-scrollbar{display:none}
 
-/* ---------- Rangées ---------- */
-.rail{margin-top:26px}
-.rhead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:10px}
-.rhead h2{font-size:20px}
-.rhead span{color:var(--dim);font-size:13px}
-.poster{flex:none;width:clamp(132px,38vw,170px);aspect-ratio:3/4;border-radius:18px;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;justify-content:space-between;padding:12px;color:#fff;
-  background:linear-gradient(170deg,var(--pc,var(--accent)) 0%,color-mix(in srgb,var(--pc,var(--accent)) 45%,#14040a) 100%);box-shadow:0 10px 22px -12px rgba(42,7,16,.55);transition:transform .15s}
-.poster:active{transform:scale(.96)}
-.poster h3{font-size:19px;font-weight:800;line-height:1.1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.poster small{font-size:12px;opacity:.85;display:block;margin-top:5px}
-.poster .plogo{align-self:flex-start;background:rgba(255,255,255,.22)}
+/* ---------- Filtres du tirage (ouverts par défaut) ---------- */
+.tfilters{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 16px 16px}
+.tfilters summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;font-size:17px}
+.tfilters summary::-webkit-details-marker{display:none}
+.tfilters summary>span{display:flex;align-items:center;gap:8px}
+.tfilters summary>span::after{content:"";width:8px;height:8px;border-right:2px solid var(--dim);border-bottom:2px solid var(--dim);transform:rotate(45deg) translateY(-2px);transition:transform .2s;margin-left:2px}
+.tfilters[open] summary>span::after{transform:rotate(-135deg) translateY(-2px)}
+.tfilters summary b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--pink);color:#fff;font-size:12px;padding:0 6px}
+.tfilters .fgroup:first-of-type{margin-top:4px}
+.lnk{color:var(--accent);font-weight:600;font-size:14px;padding:6px 0}
+
+/* ---------- Recommandations ---------- */
+.reco{background:var(--wine);color:var(--cream);border-radius:20px;padding:16px;margin-bottom:6px}
+.reco h2{font-size:18px;color:#fff}
+.reco p.hint{margin:4px 0 12px;font-size:14px;color:rgba(247,239,227,.75)}
+.reco form{display:flex;gap:8px}
+.reco input{flex:1;height:46px;border-radius:12px;border:0;padding:0 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink);outline:none}
+.reco input:focus{box-shadow:0 0 0 3px var(--gold)}
+.reco .btn{background:var(--gold);color:var(--wine);min-height:46px}
+.rres{margin-top:12px}
+.rres .list{gap:8px}
+.rres .row{border:0;color:var(--ink)}
+.why2{display:block;font-size:12.5px;color:var(--accent);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rnone{margin:12px 0 0;font-size:14px;color:rgba(247,239,227,.85)}
+.rnone b{color:#fff}
+.rclear{margin-top:10px;color:var(--gold);font-weight:600;font-size:14px}
 
 /* ---------- Logos et badges ---------- */
 .plogo{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:700;color:#fff;background:var(--pc);white-space:nowrap}
@@ -184,7 +195,7 @@ a{color:inherit}
 .d-act{display:grid;gap:10px;margin-top:18px}
 
 /* Petits écrans (iPhone SE…) : tout le ticket reste visible sans défiler */
-@media (max-height:600px){.hero{padding-top:2px}.kicker{display:none}.hero h1{font-size:22px}.hchips{margin:10px -18px 12px}.tk-main{padding:14px 12px 14px 14px}.tk-title{font-size:24px;margin:6px 0 2px}.tk-orig{display:none}.tk-pitch{-webkit-line-clamp:2;margin:6px 0 4px;font-size:14px}.tk-act{margin-top:10px}.btn{min-height:42px}}
+@media (max-height:600px){.hero{padding-top:2px}.kicker{display:none}.hero h1{font-size:22px;margin-bottom:12px}.tk-main{padding:14px 12px 14px 14px}.tk-title{font-size:24px;margin:6px 0 2px}.tk-orig{display:none}.tk-pitch{-webkit-line-clamp:2;margin:6px 0 4px;font-size:14px}.tk-act{margin-top:10px}.btn{min-height:42px}}
 @media (max-width:360px){.btn{font-size:14px;padding:0 8px;gap:5px}.btn svg{width:16px;height:16px}.tk-act{gap:6px}.ticket{grid-template-columns:minmax(0,1fr) 46px}.ticket::before,.ticket::after{right:34px}.tk-stub span{font-size:13px}}
 .toast{position:fixed;left:50%;bottom:calc(var(--tab) + var(--bot) + 14px);z-index:60;transform:translate(-50%,16px);opacity:0;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .25s;pointer-events:none;white-space:nowrap}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -212,7 +223,6 @@ a{color:inherit}
     <div class="hero">
       <p class="kicker">Joyeux Noël mon cœur</p>
       <h1>On regarde quoi ce soir&nbsp;?</h1>
-      <div class="hchips" id="q-chips" role="group" aria-label="Filtres rapides"></div>
 
       <article class="ticket" id="pick" aria-live="polite">
         <div class="tk-main">
@@ -229,12 +239,25 @@ a{color:inherit}
       <button class="btn btn-w" id="install" hidden>Installer l'app sur ce téléphone</button>
     </div>
 
-    <div id="rails"></div>
+    <details class="tfilters" id="tfilters" open>
+      <summary><span>Filtres du tirage <b id="tf-n" hidden></b></span><button class="lnk" id="t-reset" hidden>Tout effacer</button></summary>
+      <div class="fgroup"><h3>Plateforme</h3><div class="wrapc" id="t-plat"></div></div>
+      <div class="fgroup"><h3>Format</h3><div class="wrapc" id="t-type"></div></div>
+      <div class="fgroup"><h3>Thème</h3><div class="wrapc" id="t-mood"></div></div>
+      <div class="fgroup"><h3>Durée</h3><div class="wrapc" id="t-len"></div></div>
+    </details>
   </section>
 
   <!-- ============ Explorer ============ -->
   <section class="view" id="v-explore" data-title="Explorer" hidden>
     <div class="ptitle"><h1>Explorer</h1></div>
+    <section class="reco" aria-labelledby="reco-h">
+      <h2 id="reco-h">On a aimé…</h2>
+      <p class="hint">Écrivez un film ou une série qui vous a plu : on vous propose ce qui s'en rapproche dans notre liste.</p>
+      <form id="reco-f" autocomplete="off"><input id="reco-q" list="reco-names" placeholder="Ex. Severance, The Bear, Arrival…" aria-label="Un film ou une série qu'on a aimé" enterkeyhint="search"><button class="btn" type="submit">Proposer</button></form>
+      <datalist id="reco-names"></datalist>
+      <div class="rres" id="reco-r" aria-live="polite"></div>
+    </section>
     <div class="search">
       <label class="sfield"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Titre, acteur, genre…" aria-label="Rechercher" autocomplete="off"></label>
     </div>
@@ -329,7 +352,13 @@ const match=d=>(!S.plat.length||S.plat.includes(d.p))&&(S.type==="all"||d.t===S.
 const pool=()=>D.filter(d=>match(d)&&!seen[d.id]);
 
 /* ---------- Ce soir ---------- */
-const drawQuick=()=>{$("q-chips").innerHTML=fltChip()+chip("type","f","Films",S.type==="f")+chip("type","s","Séries",S.type==="s")+platChips()};
+const groups=pre=>{
+  $(pre+"-plat").innerHTML=platChips();
+  $(pre+"-type").innerHTML=[["all","Tout"],["f","Films"],["s","Séries"]].map(([v,l])=>chip("type",v,l,S.type===v)).join("");
+  $(pre+"-mood").innerHTML=[["all","Tous"],...Object.entries(MOODS)].map(([v,l])=>chip("mood",v,l,S.mood===v)).join("");
+  $(pre+"-len").innerHTML=[["all","Peu importe"],...Object.entries(LENS)].map(([v,l])=>chip("len",v,l,S.len===v)).join("");
+};
+const drawQuick=()=>{groups("t");const n=nFilters();$("tf-n").hidden=!n;$("tf-n").textContent=n;$("t-reset").hidden=!n};
 const pick=anim=>{
   const d=D.find(x=>x.id===S.cur),el=$("pick");
   if(!d){
@@ -346,12 +375,6 @@ const pick=anim=>{
   const n=pool().length;$("pool").textContent=`Tiré au sort parmi ${n} titre${n>1?"s":""} pas encore vu${n>1?"s":""}`;
 };
 const draw=()=>{const p=pool().filter(d=>d.id!==S.cur);const q=p.length?p:pool();S.cur=q.length?q[Math.floor(Math.random()*q.length)].id:null;pick(true);snap()};
-const poster=d=>`<button class="poster ${P[d.p][1]}" data-open="${esc(d.id)}"><span class="plogo">${P[d.p][0]}</span><div><h3>${esc(d.ti)}</h3><small>${kind(d)} · ${d.y}${d.r?` · ★ ${note(d)}`:""}</small></div></button>`;
-const rails=()=>{
-  const base=pool();
-  const R=[["Ajouté cette semaine",base.filter(isNew)],["Notre liste À voir",base.filter(d=>d.a)],["Nouveautés 2026",base.filter(d=>d.n)],["Hidden Gems",base.filter(d=>d.g)]];
-  $("rails").innerHTML=R.filter(r=>r[1].length).map(([t,rows])=>`<section class="rail"><div class="rhead"><h2>${t}</h2><span>${rows.length}</span></div><div class="hscroll">${rows.map(poster).join("")}</div></section>`).join("");
-};
 
 /* ---------- Explorer ---------- */
 const row=d=>{const v=!!seen[d.id];return `<article class="row${v&&S.tab!=="seen"?" seen":""}">
@@ -377,10 +400,7 @@ const seenView=()=>{
 
 /* ---------- Panneau des filtres ---------- */
 const filters=()=>{
-  $("f-plat").innerHTML=platChips();
-  $("f-type").innerHTML=[["all","Tout"],["f","Films"],["s","Séries"]].map(([v,l])=>chip("type",v,l,S.type===v)).join("");
-  $("f-mood").innerHTML=[["all","Tous"],...Object.entries(MOODS)].map(([v,l])=>chip("mood",v,l,S.mood===v)).join("");
-  $("f-len").innerHTML=[["all","Peu importe"],...Object.entries(LENS)].map(([v,l])=>chip("len",v,l,S.len===v)).join("");
+  groups("f");
   const n=D.filter(d=>match(d)&&(!S.hide||!seen[d.id])).length;
   $("fapply").textContent=`Voir ${n} titre${n>1?"s":""}`;
 };
@@ -411,7 +431,7 @@ document.querySelectorAll(".sheet").forEach(sh=>{let y0=null,dy=0;
 const tabs=["tonight","explore","seen"];
 const go=(t,top)=>{S.tab=t;tabs.forEach(x=>{$("v-"+x).hidden=x!==t;document.querySelector(`[data-tab=${x}]`).setAttribute("aria-current",x===t?"page":"false")});
   $("toptitle").textContent=$("v-"+t).dataset.title;if(top!==false)window.scrollTo(0,0);render()};
-const render=()=>{drawQuick();pick();rails();explore();seenView();if(openSheet&&openSheet.id==="sh-filters")filters();if(openSheet&&openSheet.id==="sh-detail")detail();snap()};
+const render=()=>{drawQuick();pick();explore();reco();seenView();if(openSheet&&openSheet.id==="sh-filters")filters();if(openSheet&&openSheet.id==="sh-detail")detail();snap()};
 let toastT;const toast=t=>{const el=$("toast");el.textContent=t;el.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("on"),1800)};
 const toggleSeen=id=>{seen[id]=!seen[id];save(id);if(seen[id]){toast("Ajouté aux vus ✓");if(id===S.cur)draw()}else toast("Retiré des vus");render()};
 
@@ -419,7 +439,7 @@ document.addEventListener("click",e=>{
   const c=e.target.closest("[data-k]");
   if(c){const k=c.dataset.k,v=c.dataset.v;
     if(k==="plat")S.plat=S.plat.includes(v)?S.plat.filter(x=>x!==v):[...S.plat,v];
-    else if(c.closest(".hchips,#e-chips"))S[k]=S[k]===v?"all":v;   // pastille rapide : un 2e appui l'enlève
+    else if(c.closest("#e-chips"))S[k]=S[k]===v?"all":v;   // pastille rapide : un 2e appui l'enlève
     else S[k]=v;
     if(!pool().some(d=>d.id===S.cur))draw();render();return}
   if(e.target.closest("[data-open-filters]")){filters();open("sh-filters");return}
@@ -432,7 +452,51 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 $("draw").addEventListener("click",draw);
 $("pk-seen").addEventListener("click",()=>{if(S.cur)toggleSeen(S.cur)});
-$("reset").addEventListener("click",()=>{S.plat=[];S.type="all";S.mood="all";S.len="all";if(!pool().some(d=>d.id===S.cur))draw();render()});
+const resetAll=e=>{if(e){e.preventDefault();e.stopPropagation()}S.plat=[];S.type="all";S.mood="all";S.len="all";if(!pool().some(d=>d.id===S.cur))draw();render()};
+$("reset").addEventListener("click",()=>resetAll());
+$("t-reset").addEventListener("click",resetAll);
+
+/* ---------- Recommandations « On a aimé… » ----------
+   Sans service extérieur : on s'appuie sur la liste elle-même.
+   1. les titres dont la ligne « Parce qu'on a aimé » cite ce film (lien le plus fort) ;
+   2. si c'est un titre de notre liste : ceux qui partagent ses références et ses thèmes ;
+   3. les titres dont l'histoire mentionne ce nom (un acteur, un réalisateur…). */
+const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const refs=d=>d.w.split(",").map(x=>x.trim()).filter(Boolean);
+const same=(a,b)=>{a=norm(a);b=norm(b);if(!a||!b)return false;if(a===b)return true;const s=a.length<b.length?a:b,l=a.length<b.length?b:a;return s.length>=4&&(" "+l+" ").includes(" "+s+" ")};
+let R={q:"",res:null};
+const recommend=q=>{
+  const nq=norm(q);if(nq.length<2)return {items:[],label:q};
+  const sc=new Map(),add=(d,pts,why)=>{const o=sc.get(d.id)||{d,pts:0,why:[]};o.pts+=pts;if(why&&!o.why.includes(why))o.why.push(why);sc.set(d.id,o)};
+  let label=q;
+  // 1. cité dans « Parce qu'on a aimé »
+  D.forEach(d=>refs(d).forEach(r=>{if(same(r,q)){label=r;add(d,10,`Parce qu'on a aimé ${r}`)}}));
+  // 2. c'est un titre de notre liste : mêmes références, mêmes thèmes
+  const seed=D.find(d=>same(d.ti,q)||(d.or&&same(d.or,q)));
+  if(seed){label=seed.ti;
+    D.forEach(d=>{if(d.id===seed.id)return;
+      const shared=refs(d).filter(r=>refs(seed).some(s=>same(s,r)));
+      if(shared.length)add(d,6*shared.length,`Comme ${seed.ti}, pour qui a aimé ${shared[0]}`);
+      const m=d.m.filter(x=>seed.m.includes(x));
+      if(m.length){add(d,2*m.length+(d.t===seed.t?1:0)+(d.g&&seed.g?1:0),`Même ambiance que ${seed.ti} : ${m.map(x=>MOODS[x]).join(", ")}`)}});
+  }
+  // 3. nom présent dans l'histoire (acteur, réalisateur…)
+  if(nq.length>=4)D.forEach(d=>{if(seed&&d.id===seed.id)return;if((" "+norm(d.pi)+" ").includes(" "+nq+" "))add(d,4,`Avec ${q.trim()}`)});
+  const items=[...sc.values()].filter(o=>!seen[o.d.id]).sort((a,b)=>b.pts-a.pts||(b.d.r||0)-(a.d.r||0)).slice(0,8);
+  return {items,label,seed};
+};
+const recoRow=o=>row(o.d).replace('<span class="w">',`<span class="why2">${esc(o.why[0])}</span><span class="w" hidden>`);
+const reco=()=>{const el=$("reco-r");if(!R.q){el.innerHTML="";return}
+  const {items,label,seed}=recommend(R.q);
+  el.innerHTML=items.length
+    ?`<div class="list">${items.map(recoRow).join("")}</div><button class="rclear" id="reco-x">Effacer</button>`
+    :`<p class="rnone">Rien de lié à <b>« ${esc(R.q)} »</b> dans notre liste${seed?" (à part ce titre lui-même)":""} pour l'instant. Essayez un autre titre, un acteur ou un réalisateur.</p>`;
+  const x=$("reco-x");if(x)x.onclick=()=>{R.q="";$("reco-q").value="";reco()};
+};
+$("reco-f").addEventListener("submit",e=>{e.preventDefault();R.q=$("reco-q").value.trim();$("reco-q").blur();reco()});
+$("reco-q").addEventListener("change",e=>{R.q=e.target.value.trim();reco()});
+const fillNames=()=>{const names=new Set();D.forEach(d=>{refs(d).forEach(r=>names.add(r));names.add(d.ti)});
+  $("reco-names").innerHTML=[...names].sort((a,b)=>a.localeCompare(b,"fr")).map(n=>`<option value="${esc(n)}">`).join("")};
 $("q").value=S.q;$("hide").checked=S.hide;
 $("q").addEventListener("input",e=>{S.q=e.target.value;explore();snap()});
 $("hide").addEventListener("change",e=>{S.hide=e.target.checked;render()});
@@ -449,7 +513,7 @@ async function start(){
   try{const r=await fetch((C.titlesUrl||"titles.json")+"?v="+Date.now(),{cache:"no-store"});D=await r.json()}
   catch(e){try{const r=await fetch("titles.json");D=await r.json()}catch(_){}}
   if(!S.cur||!D.some(d=>d.id===S.cur))S.cur=(pool()[Math.floor(Math.random()*pool().length)]||{}).id||null;
-  go(S.tab,false);pull();
+  fillNames();go(S.tab,false);pull();
   if(sb&&couple)sb.channel("vus-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"vus",filter:"couple=eq."+couple},()=>pull()).subscribe();
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 }
