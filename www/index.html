@@ -100,13 +100,13 @@ a{color:inherit}
 
 /* ---------- Recommandations ---------- */
 .reco{background:var(--wine);color:var(--cream);border-radius:20px;padding:16px;margin-bottom:6px}
-.reco h2{font-size:18px;color:#fff}
+.reco h2{font-size:18px;color:#fff;margin-bottom:12px}
 .reco p.hint{margin:4px 0 12px;font-size:14px;color:rgba(247,239,227,.75)}
 .reco form{display:flex;gap:8px}
 .reco input{flex:1;height:46px;border-radius:12px;border:0;padding:0 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink);outline:none}
 .reco input:focus{box-shadow:0 0 0 3px var(--gold)}
 .reco .btn{background:var(--gold);color:var(--wine);min-height:46px}
-.rres{margin-top:12px}
+.rres{margin-top:12px}.rres:empty{display:none}
 .rres .list{gap:8px}
 .rres .row{border:0;color:var(--ink)}
 .why2{display:block;font-size:12.5px;color:var(--accent);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -326,7 +326,7 @@ a{color:inherit}
             <button class="btn btn-g" id="pk-seen" aria-pressed="false"><svg><use href="#i-check"/></svg><span>On l'a vu</span></button>
           </div>
         </div>
-        <div class="tk-stub"><span>Admit two · Noël 2026</span></div>
+        <div class="tk-stub"><span>Admit two</span></div>
       </article>
       <p class="pool" id="pool"></p>
       <button class="btn btn-w" id="install" hidden>Installer l'app sur ce téléphone</button>
@@ -347,8 +347,7 @@ a{color:inherit}
     <div class="cols"><div class="side">
     <section class="reco" aria-labelledby="reco-h">
       <h2 id="reco-h">On a aimé…</h2>
-      <p class="hint">Écrivez un film ou une série qui vous a plu : on vous propose ce qui s'en rapproche dans notre liste.</p>
-      <form id="reco-f" autocomplete="off"><input id="reco-q" list="reco-names" placeholder="Ex. Severance, The Bear, Arrival…" aria-label="Un film ou une série qu'on a aimé" enterkeyhint="search"><button class="btn" type="submit">Proposer</button></form>
+      <form id="reco-f" autocomplete="off"><input id="reco-q" list="reco-names" placeholder="Ex. Severance, Arrival…" aria-label="Un film ou une série qu'on a aimé" enterkeyhint="search"><button class="btn" type="submit">Proposer</button></form>
       <datalist id="reco-names"></datalist>
       <div class="rres" id="reco-r" aria-live="polite"></div>
     </section>
