@@ -545,7 +545,7 @@ const seasons=e=>{const x=e.s;if(!x||(Array.isArray(x)&&!x.length))return"";if(!
 const vmeta=e=>[e.ys&&e.ys.length>1?e.ys.join(", "):"",e.p||"",e.k==="s"?seasons(e):""].filter(Boolean).join(" · ");
 const vrow=e=>`<button class="vrow" data-v="${esc(e.id)}"><span class="vk ${e.k}">${e.k==="s"?"Série":"Film"}</span>
   <span class="vt"><b>${esc(e.t)}${e.w==="q"?'<span class="qtag">Q</span>':""}</b><span>${esc(vmeta(e))||"&nbsp;"}</span></span>
-  ${e.q!=null||e.l!=null?`<span class="vn">${e.q!=null?`<span><i>Q</i> ${fmtN(e.q)}</span>`:""}${e.l!=null?`<span><i>L</i> ${fmtN(e.l)}</span>`:""}</span>`:""}</button>`;
+</button>`;
 const vrender=()=>{
   const all=carnet();
   const nf=all.filter(e=>e.k==="f").length;
@@ -555,10 +555,9 @@ const vrender=()=>{
   $("v-years").innerHTML=[["all","Toutes les années"],...years.map(y=>[String(y),String(y)])].map(([v,l])=>`<button class="chip" data-vf="y" data-v="${v}" aria-pressed="${VS.y===v}">${l}</button>`).join("");
   const nq=norm(VS.q);
   const rows=all.filter(e=>(VS.k==="all"||e.k===VS.k)&&(VS.w==="all"||(VS.w==="q"?e.w==="q":e.w!=="q"))&&(VS.y==="all"||String(e.y)===VS.y||(e.ys||[]).map(String).includes(VS.y))&&(!nq||norm(e.t+" "+(e.p||"")+" "+(e.c||"")).includes(nq)));
-  const shown=rows.slice(0,vLimit);let html="",cur=null,count={};
+  const shown=rows.slice(0,vLimit);let html="",cur=null;
   const yOf=e=>VS.y!=="all"?VS.y:(e.y||"Sans date");
-  rows.forEach(e=>{const y=yOf(e);count[y]=(count[y]||0)+1});
-  shown.forEach(e=>{const y=yOf(e);if(y!==cur){if(cur!==null)html+="</div>";cur=y;html+=`<div class="vyear">${y}<span>${count[y]} titre${count[y]>1?"s":""}</span></div><div class="vgrid">`}html+=vrow(e)});
+  shown.forEach(e=>{const y=yOf(e);if(y!==cur){if(cur!==null)html+="</div>";cur=y;html+=`<div class="vyear">${y}</div><div class="vgrid">`}html+=vrow(e)});
   if(cur!==null)html+="</div>";
   $("vlist").innerHTML=rows.length?html:`<div class="empty"><b>Rien trouvé</b>Essayez un autre mot, ou ajoutez-le avec « On vient de voir… ».</div>`;
   $("vmore").hidden=rows.length<=vLimit;$("vmore").textContent=`Voir plus (${rows.length-vLimit} autres)`;
