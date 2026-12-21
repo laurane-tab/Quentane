@@ -34,7 +34,9 @@ a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* ---------- Barre du haut (bordeaux) ---------- */
-.top{position:sticky;top:0;z-index:20;background:var(--wine);color:var(--cream);padding:calc(var(--top) + 8px) 20px 8px;min-height:calc(var(--top) + 46px);display:flex;align-items:center;justify-content:center}
+.top{position:sticky;top:0;z-index:20;background:var(--wine);color:var(--cream);padding:calc(var(--top) + 8px) 20px 8px;min-height:calc(var(--top) + 46px);display:flex;align-items:center}
+.top-in{width:100%;max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+.dnav{display:none}
 .top-title{font-weight:600;font-size:16px;letter-spacing:.01em}
 .top-title b{color:var(--gold);font-weight:700}
 
@@ -111,6 +113,41 @@ a{color:inherit}
 .rnone{margin:12px 0 0;font-size:14px;color:rgba(247,239,227,.85)}
 .rnone b{color:#fff}
 .rclear{margin-top:10px;color:var(--gold);font-weight:600;font-size:14px}
+
+/* ---------- Carnet (Vus) ---------- */
+.addc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:10px}
+.addc h2{font-size:18px}
+.addc input,.addc textarea,.vedit input,.vedit textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--page);border:1px solid var(--line2);border-radius:12px;padding:0 12px;height:44px;outline:none}
+.addc textarea,.vedit textarea{height:auto;padding:10px 12px;resize:vertical}
+.addc input:focus,.addc textarea:focus,.vedit input:focus,.vedit textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(138,28,51,.12)}
+.seg{display:flex;background:#f1e8df;border-radius:12px;padding:3px;gap:2px}
+.seg button{flex:1;min-height:36px;border-radius:9px;font-size:14px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--accent);box-shadow:0 1px 4px rgba(42,7,16,.12)}
+.more summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--accent);padding:4px 0;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.fgrid label{display:grid;gap:4px;font-size:12.5px;font-weight:600;color:var(--mute)}
+.fgrid .full{grid-column:1/-1}
+.fgrid .chkl{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink);font-weight:500}
+.fgrid .chkl input{width:20px;height:20px;accent-color:var(--accent)}
+.vtools{display:grid;gap:10px;margin:16px 0 6px}
+.vyear{display:flex;align-items:baseline;justify-content:space-between;margin:18px 0 8px;font-weight:800;font-size:20px}
+.vyear span{font-size:13px;font-weight:500;color:var(--dim)}
+.vgrid{display:grid;gap:8px}
+@media(min-width:640px){.vgrid{grid-template-columns:1fr 1fr}}
+.vrow{display:flex;align-items:center;gap:12px;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 12px}
+.vk{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.02em;background:#f4e6ea;color:var(--accent)}
+.vk.s{background:#e9eef9;color:#2b4fa8}
+.vt{flex:1;display:grid;gap:1px}
+.vt b{font-size:15.5px;font-weight:700;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vt span{font-size:12.5px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vn{flex:none;display:grid;gap:2px;text-align:right;font-size:12px;font-weight:700;color:var(--accent)}
+.vn i{font-style:normal;color:var(--dim);font-weight:600}
+.qtag{display:inline-block;font-size:11px;font-weight:700;color:#7a4a00;background:#f8ecd2;border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.vedit{display:grid;gap:10px}
+.vedit .fgrid{margin-top:0}
+.d-act.two{grid-template-columns:1fr 1fr}
+.btn-d{color:#b3261e;border:1.5px solid #e8c4c0;background:#fff}
 
 /* ---------- Logos et badges ---------- */
 .plogo{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:700;color:#fff;background:var(--pc);white-space:nowrap}
@@ -197,6 +234,48 @@ a{color:inherit}
 /* Petits écrans (iPhone SE…) : tout le ticket reste visible sans défiler */
 @media (max-height:600px){.hero{padding-top:2px}.kicker{display:none}.hero h1{font-size:22px;margin-bottom:12px}.tk-main{padding:14px 12px 14px 14px}.tk-title{font-size:24px;margin:6px 0 2px}.tk-orig{display:none}.tk-pitch{-webkit-line-clamp:2;margin:6px 0 4px;font-size:14px}.tk-act{margin-top:10px}.btn{min-height:42px}}
 @media (max-width:360px){.btn{font-size:14px;padding:0 8px;gap:5px}.btn svg{width:16px;height:16px}.tk-act{gap:6px}.ticket{grid-template-columns:minmax(0,1fr) 46px}.ticket::before,.ticket::after{right:34px}.tk-stub span{font-size:13px}}
+/* ================= Ordinateur ================= */
+@media (min-width:1000px){
+  .tabbar{display:none}
+  .app{max-width:1200px;padding:0 32px 56px}
+  .view{padding:0}
+  .top{padding-left:32px;padding-right:32px;min-height:calc(var(--top) + 60px)}
+  .top-in{justify-content:space-between}
+  .top-title{font-size:19px}
+  .top .mob{display:none}
+  .dnav{display:flex;gap:4px}
+  .dnav button{padding:9px 18px;border-radius:999px;font-weight:600;color:rgba(247,239,227,.72);transition:background .15s,color .15s}
+  .dnav button:hover{color:#fff;background:rgba(255,255,255,.07)}
+  .dnav button[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+  /* Ce soir : ticket à gauche, filtres à droite */
+  #v-tonight:not([hidden]){display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:start;padding-top:32px}
+  .hero{margin:0;border-radius:28px;padding:40px 40px 30px}
+  .hero h1{font-size:42px;margin-bottom:26px}
+  .kicker{font-size:16px}
+  .tk-pitch{-webkit-line-clamp:5;font-size:16px}
+  .tk-title{font-size:46px}
+  .tfilters{margin-top:0;position:sticky;top:calc(var(--top) + 84px);padding:8px 22px 22px}
+  /* Explorer et Vus : colonne fixe à gauche, liste à droite */
+  .ptitle{padding:32px 0 20px}
+  .ptitle h1{font-size:40px}
+  .cols{display:grid;grid-template-columns:380px minmax(0,1fr);gap:32px;align-items:start}
+  .side{position:sticky;top:calc(var(--top) + 84px);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:thin}
+  .search{position:static;margin:0;padding:0 0 12px}
+  .hscroll{margin:0;padding:2px 0;flex-wrap:wrap}
+  .list,.vgrid{grid-template-columns:1fr 1fr}
+  .vyear:first-child{margin-top:0}
+  .about{grid-template-columns:repeat(3,1fr);align-items:start}
+  /* Panneaux : fenêtre centrée */
+  .sheet{top:50%;bottom:auto;left:50%;right:auto;margin:0;width:min(580px,92vw);max-height:86vh;border-radius:24px;padding:22px 26px 24px;transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .2s ease}
+  .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+  .grab{display:none}
+  .toast{bottom:28px}
+  .rmain:hover,.vrow:hover{background:#fcf8f4}
+  .chip:hover{border-color:var(--accent)}
+}
+@media (min-width:1300px){.vgrid{grid-template-columns:1fr 1fr 1fr}}
+.rres .list{grid-template-columns:1fr!important}
+
 .toast{position:fixed;left:50%;bottom:calc(var(--tab) + var(--bot) + 14px);z-index:60;transform:translate(-50%,16px);opacity:0;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .25s;pointer-events:none;white-space:nowrap}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -214,7 +293,12 @@ a{color:inherit}
   <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></symbol>
 </svg>
 
-<header class="top"><span class="top-title"><b>Ciné-club</b> · <span id="toptitle">Ce soir</span></span></header>
+<header class="top"><div class="top-in">
+  <span class="top-title"><b>Ciné-club</b><span class="mob"> · <span id="toptitle">Ce soir</span></span></span>
+  <nav class="dnav" aria-label="Navigation">
+    <button data-tab="tonight">Ce soir</button><button data-tab="explore">Explorer</button><button data-tab="seen">Vus</button>
+  </nav>
+</div></header>
 
 <div class="app">
 
@@ -251,6 +335,7 @@ a{color:inherit}
   <!-- ============ Explorer ============ -->
   <section class="view" id="v-explore" data-title="Explorer" hidden>
     <div class="ptitle"><h1>Explorer</h1></div>
+    <div class="cols"><div class="side">
     <section class="reco" aria-labelledby="reco-h">
       <h2 id="reco-h">On a aimé…</h2>
       <p class="hint">Écrivez un film ou une série qui vous a plu : on vous propose ce qui s'en rapproche dans notre liste.</p>
@@ -258,12 +343,14 @@ a{color:inherit}
       <datalist id="reco-names"></datalist>
       <div class="rres" id="reco-r" aria-live="polite"></div>
     </section>
+    </div><div class="main">
     <div class="search">
       <label class="sfield"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Titre, acteur, genre…" aria-label="Rechercher" autocomplete="off"></label>
     </div>
     <div class="hscroll" id="e-chips"></div>
     <p class="count" id="count"></p>
     <div class="list" id="list"></div>
+    </div></div>
   </section>
 
   <!-- ============ Vus ============ -->
@@ -273,12 +360,40 @@ a{color:inherit}
       <p id="seensub"></p>
       <span class="syncline" id="sync" hidden><i></i><span></span></span>
     </div>
-    <div class="list" id="seenlist"></div>
+    <div class="cols"><div class="side">
+      <form class="addc" id="add-f" autocomplete="off">
+        <h2>On vient de voir…</h2>
+        <input id="a-t" list="all-names" placeholder="Titre du film ou de la série" aria-label="Titre" required enterkeyhint="done">
+        <div class="seg" role="group" aria-label="Type"><button type="button" data-ak="f" aria-pressed="true">Film</button><button type="button" data-ak="s" aria-pressed="false">Série</button></div>
+        <details class="more" id="a-more"><summary>Plus de détails : date, plateforme, notes, avis</summary>
+          <div class="fgrid">
+            <label>Date<input type="date" id="a-d"></label>
+            <label>Plateforme<input id="a-p" list="plat-names" placeholder="Netflix…"></label>
+            <label>Note Q<input id="a-q" type="text" inputmode="decimal" maxlength="4" placeholder="/ 10"></label>
+            <label>Note L<input id="a-l" type="text" inputmode="decimal" maxlength="4" placeholder="/ 10"></label>
+            <label class="full" id="a-s-l" hidden>Saison(s)<input id="a-s" placeholder="Ex. 1, ou 1-3" inputmode="numeric"></label>
+            <label class="full">Avis<textarea id="a-c" rows="2" placeholder="Un mot sur la soirée…"></textarea></label>
+            <label class="full chkl"><input type="checkbox" id="a-w"> Vu par Quentin seul</label>
+          </div>
+        </details>
+        <button class="btn btn-p btn-w" type="submit">Ajouter au carnet</button>
+      </form>
+      <div class="vtools">
+        <label class="sfield"><svg><use href="#i-search"/></svg><input id="vq" type="search" placeholder="Chercher dans le carnet…" aria-label="Chercher dans le carnet" autocomplete="off"></label>
+        <div class="hscroll" id="v-chips"></div>
+        <div class="hscroll" id="v-years"></div>
+      </div>
+    </div><div class="main">
+      <div id="vlist"></div>
+      <button class="btn btn-s btn-w" id="vmore" hidden>Voir plus</button>
     <div class="about">
       <details><summary>Comment c'est choisi</summary><p>Chaque titre part de ce qu'on a aimé dans le carnet (la ligne « Parce qu'on a aimé » le dit), et aucun n'y figure déjà. « Hidden Gem » signale les titres peu vus mais très bien accueillis par la critique ; « Notre liste À voir », ceux qu'on s'était promis de voir. Chaque semaine, de nouvelles sorties s'ajoutent avec le badge « Ajouté cette semaine ».</p></details>
       <details><summary>Disponibilité</summary><p>Catalogues français vérifiés autour du 21 décembre 2026. Les notes IMDb sont indicatives (décembre 2026) et revérifiées chaque vendredi ; un appui sur la note ouvre IMDb. Les originaux de chaque plateforme y restent ; les autres films peuvent tourner : en cas de doute, un coup d'œil sur JustWatch.</p></details>
-      <details><summary>« On l'a vu »</summary><p>Avec la synchronisation activée, les titres cochés sont partagés entre nous deux, sur tous nos appareils. Le tirage au sort les ignore, et la mise à jour de la semaine aussi.</p></details>
+      <details><summary>Le carnet</summary><p>Il reprend tout notre fichier Excel depuis 2020 : titres, années, plateformes et notes (les avis écrits n'y sont pas, le site étant public). Chaque « On l'a vu » s'y ajoute tout seul, et le formulaire « On vient de voir… » sert pour tout le reste. Avec la synchronisation activée, le carnet et les titres cochés sont partagés entre nos deux téléphones ; sinon, ils restent sur chaque appareil. Le bouton ci-dessous en garde une copie.</p><p><button class="lnk" id="export">Exporter le carnet (fichier CSV pour Excel)</button></p></details>
     </div>
+    </div></div>
+    <datalist id="all-names"></datalist>
+    <datalist id="plat-names"><option value="Netflix"><option value="HBO Max"><option value="Disney+"><option value="Prime Video"><option value="Apple TV"><option value="Canal+"><option value="Cinéma"><option value="Téléchargé"><option value="Mubi"><option value="Paramount+"></datalist>
   </section>
 </div>
 
@@ -286,7 +401,7 @@ a{color:inherit}
   <div class="in">
     <button class="tab" data-tab="tonight"><svg><use href="#i-ticket"/></svg>Ce soir</button>
     <button class="tab" data-tab="explore"><svg><use href="#i-search"/></svg>Explorer</button>
-    <button class="tab" data-tab="seen"><svg><use href="#i-seen"/></svg>Vus<span class="badge" id="seenbadge" hidden></span></button>
+    <button class="tab" data-tab="seen"><svg><use href="#i-seen"/></svg>Vus</button>
   </div>
 </nav>
 
@@ -336,6 +451,9 @@ if(!(S.mood in MOODS)&&S.mood!=="all")S.mood="all";
 if(!["tonight","explore","seen"].includes(S.tab))S.tab="tonight";
 const snap=()=>{try{localStorage.setItem("cineclub-etat",JSON.stringify({plat:S.plat,type:S.type,mood:S.mood,len:S.len,q:S.q,hide:S.hide,cur:S.cur,tab:S.tab}))}catch(e){}};
 
+const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const refs=d=>d.w.split(",").map(x=>x.trim()).filter(Boolean);
+const same=(a,b)=>{a=norm(a);b=norm(b);if(!a||!b)return false;if(a===b)return true;const s=a.length<b.length?a:b,l=a.length<b.length?b:a;return s.length>=4&&(" "+l+" ").includes(" "+s+" ")};
 /* ---------- Petits morceaux d'interface ---------- */
 const logo=d=>`<span class="plogo ${P[d.p][1]}">${P[d.p][0]}</span>`;
 const kind=d=>d.t==="f"?"Film":"Série";
@@ -390,13 +508,118 @@ const explore=()=>{
   $("list").innerHTML=rows.length?rows.map(row).join(""):`<div class="empty"><b>Rien avec ces filtres</b>Essayez d'en retirer un.</div>`;
 };
 
-/* ---------- Vus ---------- */
-const seenView=()=>{
-  const rows=D.filter(d=>seen[d.id]);
-  $("seensub").textContent=rows.length?`${rows.length} titre${rows.length>1?"s":""} regardé${rows.length>1?"s":""} ensemble`:"";
-  $("seenlist").innerHTML=rows.length?rows.map(row).join(""):`<div class="empty"><b>Rien pour l'instant</b>Cochez « On l'a vu » après une soirée film, il apparaîtra ici.</div>`;
-  const b=$("seenbadge");b.hidden=!rows.length;b.textContent=rows.length;
+/* ---------- Carnet « Vus » ----------
+   HB : historique importé du fichier Excel (vus.json, sans les avis écrits).
+   J  : nos ajouts et modifications, gardés sur l'appareil (et synchronisés si Supabase est réglé).
+   Un « On l'a vu » sur un titre de la liste crée aussi une entrée du carnet. */
+let HB=[];
+let J={};try{J=JSON.parse(localStorage.getItem("cineclub-carnet")||"{}")}catch(e){}
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+const saveJ=e=>{try{localStorage.setItem("cineclub-carnet",JSON.stringify(J))}catch(_){}
+  if(sb&&couple&&e)sb.from("carnet").upsert({couple,id:e.id,data:e,maj:new Date(e.u).toISOString()}).then(()=>{},()=>{})};
+const putJ=e=>{e.u=Date.now();J[e.id]=e;saveJ(e)};
+const fmtN=n=>n==null||n===""?"":String(+n).replace(".",",");
+const carnet=()=>{
+  const m=new Map();HB.forEach((h,i)=>m.set(h.id,{...h,_o:i+1}));
+  D.forEach(d=>{if(seen[d.id]&&!J["c-"+d.id])m.set("c-"+d.id,{id:"c-"+d.id,t:d.ti,k:d.t,y:new Date().getFullYear(),p:P[d.p][0],_o:0})});
+  Object.values(J).forEach(e=>{const b=m.get(e.id);if(e.del){m.delete(e.id);return}m.set(e.id,{...(b||{}),...e,_o:b?b._o:0})});
+  const key=e=>e.d||(e.y?String(e.y):"0");
+  return [...m.values()].sort((a,b)=>key(b).localeCompare(key(a))||a._o-b._o);
 };
+const VS={k:"all",w:"all",y:"all",q:""};let vLimit=80;
+const seasons=e=>{const x=e.s;if(!x||(Array.isArray(x)&&!x.length))return"";if(!Array.isArray(x))return "S"+String(x).replace(/\s/g,"");
+  const a=[...x].sort((p,q)=>p-q);return a.length>2&&a[a.length-1]-a[0]===a.length-1?`S${a[0]}–${a[a.length-1]}`:"S"+a.join(", ")};
+const vmeta=e=>[e.ys&&e.ys.length>1?e.ys.join(", "):"",e.p||"",e.k==="s"?seasons(e):""].filter(Boolean).join(" · ");
+const vrow=e=>`<button class="vrow" data-v="${esc(e.id)}"><span class="vk ${e.k}">${e.k==="s"?"Série":"Film"}</span>
+  <span class="vt"><b>${esc(e.t)}${e.w==="q"?'<span class="qtag">Q</span>':""}</b><span>${esc(vmeta(e))||"&nbsp;"}</span></span>
+  ${e.q!=null||e.l!=null?`<span class="vn">${e.q!=null?`<span><i>Q</i> ${fmtN(e.q)}</span>`:""}${e.l!=null?`<span><i>L</i> ${fmtN(e.l)}</span>`:""}</span>`:""}</button>`;
+const vrender=()=>{
+  const all=carnet();
+  const nf=all.filter(e=>e.k==="f").length;
+  $("seensub").textContent=`${all.length.toLocaleString("fr-FR")} titres · ${nf} films, ${all.length-nf} séries`;
+  const years=[...new Set(all.map(e=>e.y).filter(Boolean))].sort((a,b)=>b-a);
+  $("v-chips").innerHTML=[["k","all","Tout"],["k","f","Films"],["k","s","Séries"],["w","2","Ensemble"],["w","q","Quentin"]].map(([k,v,l])=>`<button class="chip" data-vf="${k}" data-v="${v}" aria-pressed="${VS[k]===v}">${l}</button>`).join("");
+  $("v-years").innerHTML=[["all","Toutes les années"],...years.map(y=>[String(y),String(y)])].map(([v,l])=>`<button class="chip" data-vf="y" data-v="${v}" aria-pressed="${VS.y===v}">${l}</button>`).join("");
+  const nq=norm(VS.q);
+  const rows=all.filter(e=>(VS.k==="all"||e.k===VS.k)&&(VS.w==="all"||(VS.w==="q"?e.w==="q":e.w!=="q"))&&(VS.y==="all"||String(e.y)===VS.y||(e.ys||[]).map(String).includes(VS.y))&&(!nq||norm(e.t+" "+(e.p||"")+" "+(e.c||"")).includes(nq)));
+  const shown=rows.slice(0,vLimit);let html="",cur=null,count={};
+  const yOf=e=>VS.y!=="all"?VS.y:(e.y||"Sans date");
+  rows.forEach(e=>{const y=yOf(e);count[y]=(count[y]||0)+1});
+  shown.forEach(e=>{const y=yOf(e);if(y!==cur){if(cur!==null)html+="</div>";cur=y;html+=`<div class="vyear">${y}<span>${count[y]} titre${count[y]>1?"s":""}</span></div><div class="vgrid">`}html+=vrow(e)});
+  if(cur!==null)html+="</div>";
+  $("vlist").innerHTML=rows.length?html:`<div class="empty"><b>Rien trouvé</b>Essayez un autre mot, ou ajoutez-le avec « On vient de voir… ».</div>`;
+  $("vmore").hidden=rows.length<=vLimit;$("vmore").textContent=`Voir plus (${rows.length-vLimit} autres)`;
+};
+const fillNames=()=>{
+  const names=new Set();D.forEach(d=>{refs(d).forEach(r=>names.add(r));names.add(d.ti)});
+  $("reco-names").innerHTML=[...names].sort((a,b)=>a.localeCompare(b,"fr")).map(n=>`<option value="${esc(n)}">`).join("");
+  const all=new Set([...D.map(d=>d.ti),...HB.map(h=>h.t)]);
+  $("all-names").innerHTML=[...all].sort((a,b)=>a.localeCompare(b,"fr")).map(n=>`<option value="${esc(n)}">`).join("");
+};
+// Formulaire « On vient de voir… »
+let addK="f";
+const parseSeasons=v=>{v=String(v||"").trim();if(!v)return undefined;const m=v.match(/^(\d+)\s*[-–]\s*(\d+)$/);
+  if(m){const a=[];for(let i=+m[1];i<=+m[2]&&a.length<40;i++)a.push(i);return a}const n=(v.match(/\d+/g)||[]).map(Number).filter(x=>x>0&&x<60);return n.length?n:undefined};
+const numOrU=v=>{if(v===""||v==null)return undefined;const n=Math.round(parseFloat(String(v).replace(",","."))*2)/2;return isFinite(n)&&n>=0&&n<=10?n:undefined};
+const readForm=pre=>{const g=x=>$(pre+x).value.trim();const d=g("-d")||today();
+  return {t:g("-t"),d,y:+d.slice(0,4),p:g("-p")||undefined,q:numOrU(g("-q")),l:numOrU(g("-l")),c:g("-c")||undefined,s:parseSeasons(g("-s")),w:$(pre+"-w").checked?"q":undefined}};
+$("add-f").addEventListener("submit",e=>{e.preventDefault();const f=readForm("a");if(!f.t)return;
+  const id="u-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  putJ({id,k:addK,...f});
+  // si c'est un titre de notre liste, il sort aussi du tirage
+  const cat=D.find(d=>same(d.ti,f.t)||(d.or&&same(d.or,f.t)));if(cat&&!seen[cat.id]){seen[cat.id]=true;save(cat.id);J["c-"+cat.id]={id:"c-"+cat.id,del:1,u:Date.now()};saveJ(J["c-"+cat.id]);if(cat.id===S.cur)draw()}
+  $("add-f").reset();$("a-more").open=false;setK("f");VS.k="all";VS.y="all";VS.q="";$("vq").value="";vLimit=80;
+  toast(`« ${f.t} » ajouté au carnet ✓`);render();
+});
+const setK=k=>{addK=k;document.querySelectorAll("[data-ak]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.ak===k));$("a-s-l").hidden=k!=="s"};
+$("a-d").value=today();
+$("vq").addEventListener("input",e=>{VS.q=e.target.value;vLimit=80;vrender()});
+$("vmore").addEventListener("click",()=>{vLimit+=120;vrender()});
+// Fiche d'une entrée du carnet, et modification
+let vId=null;
+const vdetail=edit=>{const e=carnet().find(x=>x.id===vId);if(!e){close();return}
+  if(!edit){
+    $("detail").innerHTML=`<div class="d-hero"><div class="tk-meta"><span class="plogo">${e.k==="s"?"Série":"Film"}</span>${e.w==="q"?"<span>Vu par Quentin</span>":"<span>Vu ensemble</span>"}</div><h2>${esc(e.t)}</h2>${e.y?`<p class="o">${e.ys&&e.ys.length>1?"Vu en "+e.ys.join(", "):(e.d?new Date(e.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}):"Vu en "+e.y)}</p>`:""}</div>
+      ${e.p?`<div class="d-sec"><h3>Plateforme</h3><p>${esc(e.p)}</p></div>`:""}
+      ${e.k==="s"&&seasons(e)?`<div class="d-sec"><h3>Saisons</h3><p>${esc(seasons(e).replace(/^S/,""))}</p></div>`:""}
+      ${e.q!=null||e.l!=null?`<div class="d-sec"><h3>Nos notes</h3><p>${e.q!=null?`Quentin : <b>${fmtN(e.q)}/10</b>`:""}${e.q!=null&&e.l!=null?" · ":""}${e.l!=null?`Laurane : <b>${fmtN(e.l)}/10</b>`:""}</p></div>`:""}
+      ${e.c?`<div class="d-sec"><h3>Avis</h3><p>${esc(e.c)}</p></div>`:""}
+      <div class="d-act two"><button class="btn btn-p" id="v-edit">Modifier / noter</button><button class="btn btn-d" id="v-del">Retirer</button></div>`;
+    $("v-edit").onclick=()=>vdetail(true);
+    $("v-del").onclick=()=>{if(!confirm(`Retirer « ${e.t} » du carnet ?`))return;
+      if(e.id.startsWith("c-")){const cid=e.id.slice(2);if(seen[cid]){seen[cid]=false;save(cid)}}
+      putJ({id:e.id,del:1});close();toast("Retiré du carnet");render()};
+  }else{
+    const v=x=>x==null?"":esc(String(x));
+    $("detail").innerHTML=`<div class="shead"><h2>Modifier</h2><button class="x" data-close aria-label="Fermer"><svg><use href="#i-x"/></svg></button></div>
+      <form class="vedit" id="e-f" autocomplete="off">
+        <input id="e-t" value="${v(e.t)}" aria-label="Titre" required>
+        <div class="fgrid">
+          <label>Date<input type="date" id="e-d" value="${v(e.d||"")}"></label>
+          <label>Plateforme<input id="e-p" list="plat-names" value="${v(e.p)}"></label>
+          <label>Note Q<input id="e-q" type="text" inputmode="decimal" maxlength="4" value="${v(e.q)}" placeholder="/ 10"></label>
+          <label>Note L<input id="e-l" type="text" inputmode="decimal" maxlength="4" value="${v(e.l)}" placeholder="/ 10"></label>
+          ${e.k==="s"?`<label class="full">Saison(s)<input id="e-s" value="${v(Array.isArray(e.s)?e.s.join(", "):e.s)}"></label>`:'<input id="e-s" type="hidden" value="">'}
+          <label class="full">Avis<textarea id="e-c" rows="3">${v(e.c)}</textarea></label>
+          <label class="full chkl"><input type="checkbox" id="e-w"${e.w==="q"?" checked":""}> Vu par Quentin seul</label>
+        </div>
+        <button class="btn btn-p btn-w" type="submit">Enregistrer</button>
+      </form>`;
+    $("e-f").onsubmit=ev=>{ev.preventDefault();const f=readForm("e");if(!f.t)return;
+      if(!$("e-d").value){f.d=e.d;f.y=e.y}   // pas de date saisie : on garde l'année d'origine
+      const n={...(J[e.id]||{}),id:e.id,k:e.k,...f};if(e.ys)n.ys=e.ys;
+      Object.keys(n).forEach(k=>n[k]===undefined&&delete n[k]);
+      ["q","l","c","p","s","w"].forEach(k=>{if(f[k]===undefined)n[k]=null});   // champ vidé = on l'efface
+      putJ(n);vdetail(false);toast("Enregistré ✓");render()};
+  }
+};
+// Export CSV (s'ouvre dans Excel)
+$("export").addEventListener("click",()=>{
+  const q=x=>`"${String(x??"").replace(/"/g,'""')}"`;
+  const lines=[["Titre","Type","Année","Date","Plateforme","Saisons","Note Q","Note L","Avis","Qui"].join(";")]
+    .concat(carnet().map(e=>[e.t,e.k==="s"?"Série":"Film",e.y||"",e.d||"",e.p||"",e.k==="s"?seasons(e):"",fmtN(e.q),fmtN(e.l),e.c||"",e.w==="q"?"Quentin":"Ensemble"].map(q).join(";")));
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+lines.join("\n")],{type:"text/csv"}));a.download=`carnet-cine-club-${today()}.csv`;a.click();
+});
 
 /* ---------- Panneau des filtres ---------- */
 const filters=()=>{
@@ -419,7 +642,7 @@ const detail=()=>{const d=D.find(x=>x.id===detailId);if(!d)return;const v=!!seen
 };
 let openSheet=null;
 const open=id=>{if(openSheet)close();openSheet=$(id);openSheet.scrollTop=0;openSheet.style.transform="";openSheet.classList.add("on");$("scrim").classList.add("on");document.body.style.overflow="hidden"};
-const close=()=>{if(!openSheet)return;openSheet.classList.remove("on");openSheet.style.transform="";$("scrim").classList.remove("on");document.body.style.overflow="";openSheet=null};
+const close=()=>{vId=null;if(!openSheet)return;openSheet.classList.remove("on");openSheet.style.transform="";$("scrim").classList.remove("on");document.body.style.overflow="";openSheet=null};
 // Glisser vers le bas pour fermer
 document.querySelectorAll(".sheet").forEach(sh=>{let y0=null,dy=0;
   sh.addEventListener("touchstart",e=>{if(sh.scrollTop>0)return;y0=e.touches[0].clientY;dy=0;sh.style.transition="none"},{passive:true});
@@ -429,11 +652,12 @@ document.querySelectorAll(".sheet").forEach(sh=>{let y0=null,dy=0;
 
 /* ---------- Onglets et rendu ---------- */
 const tabs=["tonight","explore","seen"];
-const go=(t,top)=>{S.tab=t;tabs.forEach(x=>{$("v-"+x).hidden=x!==t;document.querySelector(`[data-tab=${x}]`).setAttribute("aria-current",x===t?"page":"false")});
+const go=(t,top)=>{S.tab=t;tabs.forEach(x=>{$("v-"+x).hidden=x!==t;document.querySelectorAll(`[data-tab=${x}]`).forEach(b=>b.setAttribute("aria-current",x===t?"page":"false"))});
   $("toptitle").textContent=$("v-"+t).dataset.title;if(top!==false)window.scrollTo(0,0);render()};
-const render=()=>{drawQuick();pick();explore();reco();seenView();if(openSheet&&openSheet.id==="sh-filters")filters();if(openSheet&&openSheet.id==="sh-detail")detail();snap()};
+const render=()=>{drawQuick();pick();explore();reco();vrender();if(openSheet&&openSheet.id==="sh-filters")filters();if(openSheet&&openSheet.id==="sh-detail"&&!vId)detail();snap()};
 let toastT;const toast=t=>{const el=$("toast");el.textContent=t;el.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("on"),1800)};
-const toggleSeen=id=>{seen[id]=!seen[id];save(id);if(seen[id]){toast("Ajouté aux vus ✓");if(id===S.cur)draw()}else toast("Retiré des vus");render()};
+const toggleSeen=id=>{seen[id]=!seen[id];save(id);
+  const d=D.find(x=>x.id===id);if(d)putJ(seen[id]?{id:"c-"+id,t:d.ti,k:d.t,d:today(),y:new Date().getFullYear(),p:P[d.p][0]}:{id:"c-"+id,del:1});if(seen[id]){toast("Ajouté aux vus ✓");if(id===S.cur)draw()}else toast("Retiré des vus");render()};
 
 document.addEventListener("click",e=>{
   const c=e.target.closest("[data-k]");
@@ -445,7 +669,10 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-open-filters]")){filters();open("sh-filters");return}
   const s=e.target.closest("[data-seen]");if(s){toggleSeen(s.dataset.seen);return}
   const pk=e.target.closest("[data-pick]");if(pk){S.cur=pk.dataset.pick;close();go("tonight");pick(true);snap();return}
-  const o=e.target.closest("[data-open]");if(o){detailId=o.dataset.open;detail();open("sh-detail");return}
+  const o=e.target.closest("[data-open]");if(o){vId=null;detailId=o.dataset.open;detail();open("sh-detail");return}
+  const vr=e.target.closest("[data-v].vrow");if(vr){vId=vr.dataset.v;vdetail(false);open("sh-detail");return}
+  const vf=e.target.closest("[data-vf]");if(vf){const k=vf.dataset.vf,v=vf.dataset.v;VS[k]=(VS[k]===v&&k!=="y"&&v!=="all")?"all":v;vLimit=80;vrender();return}
+  const ak=e.target.closest("[data-ak]");if(ak){setK(ak.dataset.ak);return}
   if(e.target.closest("[data-close]")||e.target.id==="scrim"){close();return}
   const tb=e.target.closest("[data-tab]");if(tb){if(S.tab===tb.dataset.tab)window.scrollTo({top:0,behavior:"smooth"});else go(tb.dataset.tab);return}
 });
@@ -461,9 +688,6 @@ $("t-reset").addEventListener("click",resetAll);
    1. les titres dont la ligne « Parce qu'on a aimé » cite ce film (lien le plus fort) ;
    2. si c'est un titre de notre liste : ceux qui partagent ses références et ses thèmes ;
    3. les titres dont l'histoire mentionne ce nom (un acteur, un réalisateur…). */
-const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
-const refs=d=>d.w.split(",").map(x=>x.trim()).filter(Boolean);
-const same=(a,b)=>{a=norm(a);b=norm(b);if(!a||!b)return false;if(a===b)return true;const s=a.length<b.length?a:b,l=a.length<b.length?b:a;return s.length>=4&&(" "+l+" ").includes(" "+s+" ")};
 let R={q:"",res:null};
 const recommend=q=>{
   const nq=norm(q);if(nq.length<2)return {items:[],label:q};
@@ -495,8 +719,6 @@ const reco=()=>{const el=$("reco-r");if(!R.q){el.innerHTML="";return}
 };
 $("reco-f").addEventListener("submit",e=>{e.preventDefault();R.q=$("reco-q").value.trim();$("reco-q").blur();reco()});
 $("reco-q").addEventListener("change",e=>{R.q=e.target.value.trim();reco()});
-const fillNames=()=>{const names=new Set();D.forEach(d=>{refs(d).forEach(r=>names.add(r));names.add(d.ti)});
-  $("reco-names").innerHTML=[...names].sort((a,b)=>a.localeCompare(b,"fr")).map(n=>`<option value="${esc(n)}">`).join("")};
 $("q").value=S.q;$("hide").checked=S.hide;
 $("q").addEventListener("input",e=>{S.q=e.target.value;explore();snap()});
 $("hide").addEventListener("change",e=>{S.hide=e.target.checked;render()});
@@ -508,13 +730,20 @@ async function pull(){if(!sb||!couple){syncLine("");return}
   const nx={};(data||[]).forEach(r=>nx[r.id]=true);
   Object.keys(seen).filter(k=>seen[k]&&!nx[k]).forEach(k=>{nx[k]=true;sb.from("vus").upsert({couple,id:k,vu_le:new Date().toISOString()}).then(()=>{},()=>{})});
   seen=nx;try{localStorage.setItem("cineclub-vu",JSON.stringify(seen))}catch(e){}
+  const cj=await sb.from("carnet").select("data").eq("couple",couple);
+  if(!cj.error){const remote={};(cj.data||[]).forEach(r=>{if(r.data&&r.data.id)remote[r.data.id]=r.data});
+    Object.values(remote).forEach(r=>{if(!J[r.id]||(J[r.id].u||0)<(r.u||0))J[r.id]=r});
+    Object.values(J).forEach(l=>{if(!remote[l.id]||(remote[l.id].u||0)<(l.u||0))saveJ(l)});
+    try{localStorage.setItem("cineclub-carnet",JSON.stringify(J))}catch(e){}}
   syncLine("Synchronisé entre nos appareils");render()}
 async function start(){
   try{const r=await fetch((C.titlesUrl||"titles.json")+"?v="+Date.now(),{cache:"no-store"});D=await r.json()}
   catch(e){try{const r=await fetch("titles.json");D=await r.json()}catch(_){}}
+  try{const r=await fetch("vus.json");HB=await r.json()}catch(e){HB=[]}
   if(!S.cur||!D.some(d=>d.id===S.cur))S.cur=(pool()[Math.floor(Math.random()*pool().length)]||{}).id||null;
   fillNames();go(S.tab,false);pull();
-  if(sb&&couple)sb.channel("vus-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"vus",filter:"couple=eq."+couple},()=>pull()).subscribe();
+  if(sb&&couple){sb.channel("vus-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"vus",filter:"couple=eq."+couple},()=>pull()).subscribe();
+    sb.channel("carnet-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"carnet",filter:"couple=eq."+couple},()=>pull()).subscribe()}
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 }
 // Bouton « Installer l'app » (Chrome / Android / ordinateur)
