@@ -1,0 +1,24 @@
+{
+  "name": "cineclub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cin\u00e9-club \u2014 on regarde quoi ce soir ?",
+  "scripts": {
+    "serve": "npx serve www -l 5173",
+    "cap:add:ios": "npx cap add ios",
+    "cap:add:android": "npx cap add android",
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor '#2a0710' --splashBackgroundColor '#2a0710'",
+    "sync": "npx cap sync",
+    "ios": "npx cap open ios",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/assets": "^3.0.5"
+  }
+}

@@ -1,0 +1,1591 @@
+[
+ {
+  "id": "widows-bay",
+  "ti": "Widow's Bay",
+  "p": "apple",
+  "t": "s",
+  "y": 2026,
+  "f": "1 saison · épisodes de 40 min",
+  "l": "mini",
+  "m": [
+   "rire"
+  ],
+  "pi": "Le maire d'une île de Nouvelle-Angleterre veut attirer les touristes, sauf que l'île a un sérieux problème de surnaturel. Comédie horrifique, l'une des séries de l'année.",
+  "w": "Severance, Hacks",
+  "n": 1,
+  "g": 1
+ },
+ {
+  "id": "shrinking",
+  "ti": "Shrinking",
+  "or": "Saisons 2 et 3",
+  "p": "apple",
+  "t": "s",
+  "y": 2026,
+  "f": "Épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Harrison Ford et Jason Segel en psys qui disent tout haut ce qu'ils pensent. On s'était arrêtés après la saison 1 : il en reste deux.",
+  "w": "Shrinking saison 1, Ted Lasso",
+  "n": 1,
+  "r": 8.1
+ },
+ {
+  "id": "sugar",
+  "ti": "Sugar",
+  "p": "apple",
+  "t": "s",
+  "y": 2024,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "polar"
+  ],
+  "pi": "Colin Farrell en détective privé élégant à Los Angeles, dans un néo-noir qui rend hommage aux classiques… avant un virage que personne n'attend.",
+  "w": "L.A. Confidential, Chinatown, Gangster Squad",
+  "g": 1,
+  "r": 7
+ },
+ {
+  "id": "bad-monkey",
+  "ti": "Bad Monkey",
+  "p": "apple",
+  "t": "s",
+  "y": 2024,
+  "f": "10 épisodes",
+  "l": "mini",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Vince Vaughn en flic rétrogradé inspecteur sanitaire aux Keys, un bras humain et un singe très mal élevé. Un polar au soleil.",
+  "w": "The Nice Guys, Wedding Crashers",
+  "g": 1,
+  "r": 7.4
+ },
+ {
+  "id": "tetris",
+  "ti": "Tetris",
+  "p": "apple",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 58",
+  "l": "court",
+  "m": [
+   "polar"
+  ],
+  "pi": "La vraie course pour les droits du jeu, entre l'Amérique, le Japon et l'URSS de 1988 : un thriller de guerre froide au rythme 8-bit.",
+  "w": "Le Mans 66, Ferrari",
+  "g": 1,
+  "r": 7.4
+ },
+ {
+  "id": "dope-thief",
+  "ti": "Dope Thief",
+  "p": "apple",
+  "t": "s",
+  "y": 2025,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "action"
+  ],
+  "pi": "Deux amis se font passer pour des agents de la DEA pour braquer des dealers… et tombent sur bien plus gros. Brian Tyree Henry, impressionnant.",
+  "w": "Beef, Black Rabbit",
+  "g": 1
+ },
+ {
+  "id": "tehran",
+  "ti": "Téhéran",
+  "or": "Tehran",
+  "p": "apple",
+  "t": "s",
+  "y": 2020,
+  "f": "Plusieurs saisons",
+  "l": "saga",
+  "m": [
+   "polar",
+   "action"
+  ],
+  "pi": "Une hackeuse du Mossad infiltrée à Téhéran voit sa mission dérailler dès le premier soir. Espionnage israélien nerveux, très peu vu en France.",
+  "w": "Black Doves, The Day of the Jackal",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "afterparty",
+  "ti": "The Afterparty",
+  "p": "apple",
+  "t": "s",
+  "y": 2022,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Un meurtre après une soirée d'anciens du lycée ; chaque témoin raconte sa version dans un genre de film différent (comédie musicale, film d'action, thriller…).",
+  "w": "Glass Onion, Wake Up Dead Man",
+  "g": 1,
+  "r": 7.1
+ },
+ {
+  "id": "sunny",
+  "ti": "Sunny",
+  "p": "apple",
+  "t": "s",
+  "y": 2024,
+  "f": "10 épisodes",
+  "l": "mini",
+  "m": [
+   "sf",
+   "polar"
+  ],
+  "pi": "Rashida Jones, Américaine à Kyoto, perd mari et fils dans un accident d'avion et hérite d'un robot domestique qui en sait plus qu'il ne dit. Étrange et attachant.",
+  "w": "Severance, Lost in Translation",
+  "g": 1,
+  "r": 6.6
+ },
+ {
+  "id": "fingernails",
+  "ti": "Fingernails",
+  "p": "apple",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 53",
+  "l": "court",
+  "m": [
+   "sf",
+   "larmes"
+  ],
+  "pi": "Un test scientifique prouve si un couple s'aime vraiment. Jessie Buckley, Riz Ahmed : une romance d'anticipation douce et troublante.",
+  "w": "Past Lives, All of Us Strangers",
+  "g": 1,
+  "r": 6
+ },
+ {
+  "id": "swan-song",
+  "ti": "Swan Song",
+  "p": "apple",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 52",
+  "l": "court",
+  "m": [
+   "drame",
+   "sf",
+   "larmes"
+  ],
+  "pi": "Mahershala Ali, condamné, peut se faire remplacer par un clone sans que sa famille le sache. De la SF intime, sans effets, qui serre le cœur.",
+  "w": "Moon, Ex Machina",
+  "g": 1,
+  "r": 6.6
+ },
+ {
+  "id": "mythic",
+  "ti": "Mythic Quest",
+  "p": "apple",
+  "t": "s",
+  "y": 2020,
+  "f": "4 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Les coulisses d'un studio de jeu vidéo et de son patron mégalo. Une comédie de bureau qui cache quelques épisodes bouleversants.",
+  "w": "The Studio, The Office",
+  "g": 1,
+  "r": 7.6
+ },
+ {
+  "id": "flora",
+  "ti": "Flora and Son",
+  "p": "apple",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 37",
+  "l": "court",
+  "m": [
+   "rire",
+   "larmes"
+  ],
+  "pi": "À Dublin, une mère célibataire qui ne sait plus quoi faire de son ado se met à la guitare avec un prof en visio depuis Los Angeles. Par le réalisateur de Once.",
+  "w": "CODA, Cha Cha Real Smooth",
+  "g": 1,
+  "r": 6.9
+ },
+ {
+  "id": "on-rocks",
+  "ti": "On the Rocks",
+  "p": "apple",
+  "t": "f",
+  "y": 2020,
+  "f": "1 h 36",
+  "l": "court",
+  "m": [
+   "rire"
+  ],
+  "pi": "Rashida Jones soupçonne son mari ; son père, Bill Murray en séducteur incorrigible, décide de mener l'enquête avec elle dans New York. Sofia Coppola, léger et élégant.",
+  "w": "Lost in Translation",
+  "g": 1,
+  "r": 6.4
+ },
+ {
+  "id": "palmer",
+  "ti": "Palmer",
+  "p": "apple",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 50",
+  "l": "court",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Un ancien espoir du football sort de prison et se retrouve à s'occuper du petit garçon de sa voisine. Justin Timberlake, étonnamment juste.",
+  "w": "The Holdovers, The Descendants",
+  "g": 1,
+  "r": 7.3
+ },
+ {
+  "id": "wolfs",
+  "ti": "Wolfs",
+  "p": "apple",
+  "t": "f",
+  "y": 2024,
+  "f": "1 h 48",
+  "l": "court",
+  "m": [
+   "rire",
+   "action"
+  ],
+  "pi": "Clooney et Pitt, deux « nettoyeurs » qui détestent travailler en duo, appelés sur le même cadavre. Une nuit à New York, du charme et des répliques.",
+  "w": "Ocean's Eleven, The Nice Guys",
+  "r": 6.5
+ },
+ {
+  "id": "greyhound",
+  "ti": "USS Greyhound",
+  "or": "Greyhound",
+  "p": "apple",
+  "t": "f",
+  "y": 2020,
+  "f": "1 h 31",
+  "l": "court",
+  "m": [
+   "action"
+  ],
+  "pi": "Tom Hanks commande un destroyer qui escorte un convoi dans l'Atlantique, sous la menace des U-Boote. Sec, tendu, court.",
+  "w": "Saving Private Ryan, Apollo 13",
+  "r": 7
+ },
+ {
+  "id": "spirited",
+  "ti": "Spirited",
+  "p": "apple",
+  "t": "f",
+  "y": 2022,
+  "f": "2 h 07",
+  "l": "long",
+  "m": [
+   "rire"
+  ],
+  "pi": "Le Chant de Noël en comédie musicale : Will Ferrell en fantôme du Noël présent, Ryan Reynolds en roi du marketing à convertir. Pour le soir du 24.",
+  "w": "Love Actually, The Greatest Showman",
+  "r": 6.6
+ },
+ {
+  "id": "barry",
+  "ti": "Barry",
+  "p": "hbo",
+  "t": "s",
+  "y": 2018,
+  "f": "4 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Un tueur à gages déprimé se découvre une passion pour le théâtre à Los Angeles. Bill Hader, entre comédie noire et vrai drame.",
+  "w": "Hacks, Veep",
+  "a": 1,
+  "r": 8.4
+ },
+ {
+  "id": "leftovers",
+  "ti": "The Leftovers",
+  "p": "hbo",
+  "t": "s",
+  "y": 2014,
+  "f": "3 saisons",
+  "l": "saga",
+  "m": [
+   "drame",
+   "sf",
+   "larmes"
+  ],
+  "pi": "2 % de l'humanité disparaît d'un coup ; trois ans plus tard, une petite ville tente de vivre avec. Mystérieux, bouleversant, d'un des créateurs de Lost.",
+  "w": "Station Eleven, Severance",
+  "a": 1,
+  "g": 1,
+  "r": 8.3
+ },
+ {
+  "id": "six-feet",
+  "ti": "Six Feet Under",
+  "p": "hbo",
+  "t": "s",
+  "y": 2001,
+  "f": "5 saisons",
+  "l": "saga",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Une famille de pompes funèbres à Los Angeles. La « série longue d'hiver » idéale, avec l'une des plus belles fins de l'histoire de la télé.",
+  "w": "The Sopranos, Succession",
+  "a": 1,
+  "r": 8.7
+ },
+ {
+  "id": "show-me",
+  "ti": "Show Me a Hero",
+  "p": "hbo",
+  "t": "s",
+  "y": 2015,
+  "f": "6 épisodes",
+  "l": "mini",
+  "m": [
+   "drame"
+  ],
+  "pi": "Oscar Isaac, jeune maire de Yonkers, face à une bataille sur des logements sociaux dans les années 80. David Simon, au sommet.",
+  "w": "The Night Of, Task",
+  "a": 1,
+  "g": 1,
+  "r": 8
+ },
+ {
+  "id": "olive",
+  "ti": "Olive Kitteridge",
+  "p": "hbo",
+  "t": "s",
+  "y": 2014,
+  "f": "4 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Frances McDormand en prof revêche du Maine, sur vingt-cinq ans. Quatre épisodes, aucun de trop.",
+  "w": "Manchester by the Sea, The Descendants",
+  "a": 1,
+  "g": 1,
+  "r": 8.1
+ },
+ {
+  "id": "deuce",
+  "ti": "The Deuce",
+  "p": "hbo",
+  "t": "s",
+  "y": 2017,
+  "f": "3 saisons",
+  "l": "saga",
+  "m": [
+   "drame",
+   "polar"
+  ],
+  "pi": "Times Square, 1971 : la naissance de l'industrie du porno vue par ceux qui y travaillent. Maggie Gyllenhaal et James Franco (en jumeaux).",
+  "w": "Boogie Nights, Mobland",
+  "a": 1,
+  "g": 1,
+  "r": 8.1
+ },
+ {
+  "id": "insecure",
+  "ti": "Insecure",
+  "p": "hbo",
+  "t": "s",
+  "y": 2016,
+  "f": "5 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Issa Rae et sa meilleure amie entre amours, boulot et Los Angeles. Drôle, chaleureux, à regarder par deux épisodes.",
+  "w": "Hacks, Friends and Neighbors",
+  "a": 1,
+  "r": 8
+ },
+ {
+  "id": "love-death",
+  "ti": "Love & Death",
+  "p": "hbo",
+  "t": "s",
+  "y": 2023,
+  "f": "7 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Elizabeth Olsen dans un fait divers texan de 1980 : une femme au foyer modèle, une liaison, une hache. Vrai crime, vraie tension.",
+  "w": "The Staircase, Why Women Kill",
+  "r": 7
+ },
+ {
+  "id": "scenes",
+  "ti": "Scenes from a Marriage",
+  "p": "hbo",
+  "t": "s",
+  "y": 2021,
+  "f": "5 épisodes",
+  "l": "mini",
+  "m": [
+   "drame"
+  ],
+  "pi": "Oscar Isaac et Jessica Chastain rejouent Bergman : un couple, cinq soirs, tout ce qu'on ne se dit pas. Intense, à voir ensemble.",
+  "w": "The Undoing, Revolutionary Road",
+  "r": 7.4
+ },
+ {
+  "id": "proud",
+  "ti": "Proud",
+  "p": "hbo",
+  "t": "s",
+  "y": 2026,
+  "f": "Mini-série polonaise",
+  "l": "mini",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Révélée à Séries Mania 2026 : une mini-série queer polonaise saluée comme l'une des plus belles surprises de l'année.",
+  "w": "Heated Rivalry, All of Us Strangers",
+  "n": 1,
+  "g": 1
+ },
+ {
+  "id": "let-talk",
+  "ti": "Let Them All Talk",
+  "p": "hbo",
+  "t": "f",
+  "y": 2020,
+  "f": "1 h 53",
+  "l": "court",
+  "m": [
+   "rire"
+  ],
+  "pi": "Meryl Streep, romancière, embarque deux vieilles amies sur le Queen Mary 2. Soderbergh, tourné pendant une vraie traversée.",
+  "w": "The Holdovers, Triangle of Sadness",
+  "a": 1,
+  "g": 1
+ },
+ {
+  "id": "chair-co",
+  "ti": "The Chair Company",
+  "p": "hbo",
+  "t": "s",
+  "y": 2025,
+  "f": "8 épisodes de 30 min",
+  "l": "mini",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Tim Robinson tombe de sa chaise en pleine réunion et se persuade qu'une conspiration se cache derrière le fabricant. Absurde, angoissant, hilarant.",
+  "w": "Severance, et le « Tim Robinson » de notre liste À voir",
+  "a": 1,
+  "g": 1
+ },
+ {
+  "id": "somebody",
+  "ti": "Somebody Somewhere",
+  "p": "hbo",
+  "t": "s",
+  "y": 2022,
+  "f": "3 saisons · épisodes de 28 min",
+  "l": "saga",
+  "m": [
+   "rire",
+   "larmes"
+  ],
+  "pi": "Au Kansas, une femme en deuil retrouve goût à la vie grâce au chant et à une bande de marginaux. La série la plus tendre d'HBO, et presque personne ne la connaît.",
+  "w": "Hacks, The Bear",
+  "g": 1,
+  "r": 8.2
+ },
+ {
+  "id": "rehearsal",
+  "ti": "The Rehearsal",
+  "p": "hbo",
+  "t": "s",
+  "y": 2022,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Nathan Fielder aide de vrais gens à répéter les moments difficiles de leur vie dans des décors reconstruits à l'identique. Inclassable, entre documentaire et expérience.",
+  "w": "The Studio, Bref 2",
+  "g": 1,
+  "r": 8.3
+ },
+ {
+  "id": "john-wilson",
+  "ti": "How To with John Wilson",
+  "p": "hbo",
+  "t": "s",
+  "y": 2020,
+  "f": "3 saisons · épisodes de 25 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Un homme filme New York au caméscope pour répondre à des questions banales (« comment trouver une place ? ») et finit toujours ailleurs. Du documentaire drôle et poétique.",
+  "w": "Bref 2, Welcome to Wrexham",
+  "g": 1,
+  "r": 8.5
+ },
+ {
+  "id": "we-own",
+  "ti": "We Own This City",
+  "p": "hbo",
+  "t": "s",
+  "y": 2022,
+  "f": "6 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Une brigade de police de Baltimore qui vole plus que les dealers. David Simon revient sur son terrain de The Wire, avec Jon Bernthal.",
+  "w": "Training Day, Task",
+  "g": 1,
+  "r": 7.9
+ },
+ {
+  "id": "irma-vep",
+  "ti": "Irma Vep",
+  "p": "hbo",
+  "t": "s",
+  "y": 2022,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "rire"
+  ],
+  "pi": "Alicia Vikander, star américaine, tourne à Paris un remake des Vampires sous la direction d'un réalisateur fragile. Olivier Assayas, sur les coulisses du cinéma.",
+  "w": "Vie privée, Nouvelle Vague",
+  "g": 1,
+  "r": 6.5
+ },
+ {
+  "id": "candelabra",
+  "ti": "Ma vie avec Liberace",
+  "or": "Behind the Candelabra",
+  "p": "hbo",
+  "t": "f",
+  "y": 2013,
+  "f": "1 h 58",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Michael Douglas en Liberace, Matt Damon en jeune amant : dix ans de paillettes et d'emprise. Soderbergh, flamboyant.",
+  "w": "Elvis, Rocketman",
+  "g": 1,
+  "r": 7
+ },
+ {
+  "id": "reality",
+  "ti": "Reality",
+  "p": "hbo",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 23",
+  "l": "court",
+  "m": [
+   "polar"
+  ],
+  "pi": "Sydney Sweeney, lanceuse d'alerte, interrogée par le FBI chez elle ; chaque mot vient de la vraie transcription. Une heure vingt d'apnée.",
+  "w": "Zero Dark Thirty, Unbelievable",
+  "g": 1,
+  "r": 6.8
+ },
+ {
+  "id": "temple",
+  "ti": "Temple Grandin",
+  "p": "hbo",
+  "t": "f",
+  "y": 2010,
+  "f": "1 h 47",
+  "l": "court",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Claire Danes en jeune femme autiste qui révolutionne l'élevage américain. Un téléfilm HBO multi-récompensé, lumineux.",
+  "w": "Hidden Figures, CODA",
+  "g": 1,
+  "r": 8.2
+ },
+ {
+  "id": "clayton",
+  "ti": "Michael Clayton",
+  "p": "hbo",
+  "t": "f",
+  "y": 2007,
+  "f": "1 h 59",
+  "l": "court",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "George Clooney, « nettoyeur » d'un grand cabinet d'avocats, face à une multinationale qui empoisonne. Le thriller d'entreprise parfait.",
+  "w": "Erin Brockovich, Ocean's Eleven",
+  "r": 7.2
+ },
+ {
+  "id": "her",
+  "ti": "Her",
+  "p": "hbo",
+  "t": "f",
+  "y": 2013,
+  "f": "2 h 06",
+  "l": "long",
+  "m": [
+   "sf",
+   "larmes"
+  ],
+  "pi": "Joaquin Phoenix tombe amoureux de son assistant vocal (la voix de Scarlett Johansson). Spike Jonze, d'une douceur infinie.",
+  "w": "Lost in Translation, Past Lives",
+  "r": 8
+ },
+ {
+  "id": "eden",
+  "ti": "À l'est d'Eden",
+  "or": "East of Eden",
+  "p": "netflix",
+  "t": "s",
+  "y": 2026,
+  "f": "7 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Florence Pugh et Mike Faist dans le Steinbeck : deux frères, un père, une mère fascinante et terrible. Le gros succès Netflix de l'automne.",
+  "w": "The Brutalist, There Will Be Blood",
+  "n": 1
+ },
+ {
+  "id": "fargo",
+  "ti": "Fargo",
+  "p": "netflix",
+  "t": "s",
+  "y": 2014,
+  "f": "5 saisons indépendantes",
+  "l": "saga",
+  "m": [
+   "polar",
+   "rire"
+  ],
+  "pi": "Une affaire criminelle par saison dans le Minnesota enneigé, humour noir compris. La saison 5 (Juno Temple, Jon Hamm) vient d'arriver.",
+  "w": "No Country for Old Men, notre trilogie Coen de 2021",
+  "n": 1,
+  "r": 8.9
+ },
+ {
+  "id": "peaky",
+  "ti": "Peaky Blinders : The Immortal Man",
+  "p": "netflix",
+  "t": "f",
+  "y": 2026,
+  "f": "1 h 54",
+  "l": "court",
+  "m": [
+   "action",
+   "drame"
+  ],
+  "pi": "Tommy Shelby revient pour un film pendant la Seconde Guerre mondiale. La suite directe de la saison 6.",
+  "w": "Peaky Blinders saison 6",
+  "n": 1
+ },
+ {
+  "id": "ripley",
+  "ti": "Ripley",
+  "p": "netflix",
+  "t": "s",
+  "y": 2024,
+  "f": "8 épisodes · noir et blanc",
+  "l": "mini",
+  "m": [
+   "polar"
+  ],
+  "pi": "Andrew Scott en Tom Ripley, dans une Italie en noir et blanc somptueuse. Lent, glaçant, d'une beauté folle.",
+  "w": "The Talented Mr. Ripley (vu en 2023)",
+  "g": 1,
+  "r": 8
+ },
+ {
+  "id": "mindhunter",
+  "ti": "Mindhunter",
+  "p": "netflix",
+  "t": "s",
+  "y": 2017,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "polar"
+  ],
+  "pi": "Fincher et les débuts du profilage au FBI, à interroger les tueurs en série en prison. Hypnotique.",
+  "w": "Zodiac, Gone Girl",
+  "r": 8.6
+ },
+ {
+  "id": "nobody",
+  "ti": "Nobody Wants This",
+  "p": "netflix",
+  "t": "s",
+  "y": 2024,
+  "f": "Épisodes de 25 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Kristen Bell, podcasteuse sur le sexe, tombe amoureuse d'Adam Brody, rabbin. La comédie romantique la plus charmante de la plateforme.",
+  "w": "Crazy, Stupid, Love, Forgetting Sarah Marshall",
+  "r": 7.8
+ },
+ {
+  "id": "killer",
+  "ti": "The Killer",
+  "p": "netflix",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 58",
+  "l": "court",
+  "m": [
+   "action",
+   "polar"
+  ],
+  "pi": "Michael Fassbender, tueur méthodique qui rate un contrat et part régler ses comptes. Fincher, précis comme une horloge.",
+  "w": "Collateral, Drive, Léon",
+  "r": 6.7
+ },
+ {
+  "id": "when-they",
+  "ti": "When They See Us",
+  "p": "netflix",
+  "t": "s",
+  "y": 2019,
+  "f": "4 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Les « Central Park Five », cinq ados accusés à tort en 1989. Ava DuVernay, éprouvant et nécessaire.",
+  "w": "Unbelievable, The Night Of",
+  "a": 1,
+  "r": 8.8
+ },
+ {
+  "id": "unorthodox",
+  "ti": "Unorthodox",
+  "p": "netflix",
+  "t": "s",
+  "y": 2020,
+  "f": "4 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Une jeune femme fuit sa communauté hassidique de Brooklyn pour Berlin. Quatre épisodes, d'une traite.",
+  "w": "Adolescence, Unbelievable",
+  "a": 1,
+  "r": 8
+ },
+ {
+  "id": "malcolm",
+  "ti": "Malcolm & Marie",
+  "p": "netflix",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 46 · noir et blanc",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Zendaya et John David Washington, une nuit, une maison, une dispute qui monte. Huis clos de couple, très beau à l'image.",
+  "w": "Euphoria, Revolutionary Road",
+  "a": 1,
+  "g": 1,
+  "r": 6.6
+ },
+ {
+  "id": "his-house",
+  "ti": "His House",
+  "p": "netflix",
+  "t": "f",
+  "y": 2020,
+  "f": "1 h 33",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Un couple de réfugiés soudanais obtient une maison en Angleterre… qui ne veut pas d'eux. Film d'horreur intelligent et court.",
+  "w": "Get Out, Heretic",
+  "a": 1,
+  "g": 1,
+  "r": 6.5
+ },
+ {
+  "id": "sweepers",
+  "ti": "Space Sweepers",
+  "p": "netflix",
+  "t": "f",
+  "y": 2021,
+  "f": "2 h 16",
+  "l": "long",
+  "m": [
+   "sf",
+   "action"
+  ],
+  "pi": "Des éboueurs de l'espace coréens trouvent une petite fille qui est en fait une arme. Space-opera généreux et fun.",
+  "w": "Guardians of the Galaxy, Edge of Tomorrow",
+  "a": 1,
+  "g": 1,
+  "r": 6.5
+ },
+ {
+  "id": "kleo",
+  "ti": "Kleo",
+  "p": "netflix",
+  "t": "s",
+  "y": 2022,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "action",
+   "polar",
+   "rire"
+  ],
+  "pi": "Une tueuse de la Stasi, trahie, sort de prison à la chute du Mur et se venge. Pop, violent et drôle, un petit bijou allemand.",
+  "w": "Black Doves, Lupin",
+  "g": 1,
+  "r": 7.2
+ },
+ {
+  "id": "giri",
+  "ti": "Giri/Haji",
+  "p": "netflix",
+  "t": "s",
+  "y": 2019,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Un inspecteur de Tokyo part à Londres chercher son frère, yakuza présumé mort. Polar anglo-japonais, élégant et inattendu.",
+  "w": "The Night Manager, Slow Horses",
+  "a": 1,
+  "g": 1,
+  "r": 7.9
+ },
+ {
+  "id": "kingdom",
+  "ti": "Kingdom",
+  "p": "netflix",
+  "t": "s",
+  "y": 2019,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "action"
+  ],
+  "pi": "Une épidémie de morts-vivants dans la Corée médiévale, pendant que la cour se déchire pour le trône. Game of Thrones rencontre 28 jours plus tard.",
+  "w": "28 Years Later, Shōgun",
+  "g": 1,
+  "r": 8.3
+ },
+ {
+  "id": "fair-play",
+  "ti": "Fair Play",
+  "p": "netflix",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 53",
+  "l": "court",
+  "m": [
+   "polar"
+  ],
+  "pi": "Un couple caché dans un fonds d'investissement new-yorkais : elle obtient la promotion qu'il attendait. Thriller érotique et toxique.",
+  "w": "Industry, Babygirl",
+  "g": 1,
+  "r": 6.4
+ },
+ {
+  "id": "mo",
+  "ti": "Mo",
+  "p": "netflix",
+  "t": "s",
+  "y": 2022,
+  "f": "2 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire",
+   "drame"
+  ],
+  "pi": "Mo Amer, réfugié palestinien à Houston sans papiers, entre petits boulots, famille et falafels. Drôle, touchant et très peu vu.",
+  "w": "Beef, The Bear",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "calibre",
+  "ti": "Calibre",
+  "p": "netflix",
+  "t": "f",
+  "y": 2018,
+  "f": "1 h 41",
+  "l": "court",
+  "m": [
+   "polar"
+  ],
+  "pi": "Deux amis partent chasser dans les Highlands ; un accident, un village fermé, et tout dérape. Petit thriller écossais redoutable.",
+  "w": "No Country for Old Men, Manchester by the Sea",
+  "g": 1,
+  "r": 6.8
+ },
+ {
+  "id": "ending",
+  "ti": "Je veux juste en finir",
+  "or": "I'm Thinking of Ending Things",
+  "p": "netflix",
+  "t": "f",
+  "y": 2020,
+  "f": "2 h 14",
+  "l": "long",
+  "m": [
+   "sf",
+   "drame"
+  ],
+  "pi": "Une jeune femme rencontre les parents de son petit ami un soir de neige, et la réalité se dérègle. Charlie Kaufman : déroutant, à discuter après.",
+  "w": "Severance, Moon",
+  "g": 1,
+  "r": 6.6
+ },
+ {
+  "id": "kodachrome",
+  "ti": "Kodachrome",
+  "p": "netflix",
+  "t": "f",
+  "y": 2017,
+  "f": "1 h 45",
+  "l": "court",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Un fils et son père photographe mourant traversent les États-Unis pour développer quatre dernières pellicules avant la fermeture du labo. Ed Harris, superbe.",
+  "w": "The Descendants, Nebraska",
+  "g": 1,
+  "r": 6.8
+ },
+ {
+  "id": "marriage",
+  "ti": "Marriage Story",
+  "p": "netflix",
+  "t": "f",
+  "y": 2019,
+  "f": "2 h 17",
+  "l": "long",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Adam Driver et Scarlett Johansson se séparent, entre New York et Los Angeles. Drôle et déchirant, de Baumbach.",
+  "w": "Jay Kelly, The Roses",
+  "r": 7.9
+ },
+ {
+  "id": "okja",
+  "ti": "Okja",
+  "p": "netflix",
+  "t": "f",
+  "y": 2017,
+  "f": "2 h 00",
+  "l": "court",
+  "m": [
+   "sf",
+   "action"
+  ],
+  "pi": "Une petite Coréenne tente de sauver son cochon géant des griffes d'une multinationale agroalimentaire. Bong Joon-ho, tendre et féroce.",
+  "w": "Snowpiercer, Mickey 17",
+  "r": 7.3
+ },
+ {
+  "id": "is-this",
+  "ti": "Is This Thing On?",
+  "p": "disney",
+  "t": "f",
+  "y": 2025,
+  "f": "2 h 01",
+  "l": "long",
+  "m": [
+   "rire",
+   "larmes"
+  ],
+  "pi": "Will Arnett, en plein divorce, se met au stand-up à New York ; Laura Dern face à lui. Réalisé par Bradley Cooper, sur Disney+ depuis le 27 novembre.",
+  "w": "The Roses, Jay Kelly",
+  "n": 1
+ },
+ {
+  "id": "americans",
+  "ti": "The Americans",
+  "p": "disney",
+  "t": "s",
+  "y": 2013,
+  "f": "6 saisons",
+  "l": "saga",
+  "m": [
+   "polar"
+  ],
+  "pi": "Deux espions du KGB se font passer pour un couple américain modèle dans la banlieue de Washington. Espionnage et histoire de couple.",
+  "w": "The Night Manager, Slow Horses, Black Doves",
+  "r": 8.4
+ },
+ {
+  "id": "atlanta",
+  "ti": "Atlanta",
+  "p": "disney",
+  "t": "s",
+  "y": 2016,
+  "f": "4 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Donald Glover manage son cousin rappeur à Atlanta. Absurde, drôle, imprévisible d'un épisode à l'autre.",
+  "w": "The Bear, Sorry to Bother You",
+  "r": 8.6
+ },
+ {
+  "id": "say-nothing",
+  "ti": "Say Nothing",
+  "p": "disney",
+  "t": "s",
+  "y": 2024,
+  "f": "9 épisodes",
+  "l": "mini",
+  "m": [
+   "drame",
+   "polar"
+  ],
+  "pi": "Belfast, les années de plomb, et une disparition qui hante quarante ans de silence. Adapté du grand livre-enquête.",
+  "w": "Belfast, Black Doves",
+  "g": 1,
+  "r": 7.9
+ },
+ {
+  "id": "paradise",
+  "ti": "Paradise",
+  "p": "disney",
+  "t": "s",
+  "y": 2025,
+  "f": "Saison 1",
+  "l": "mini",
+  "m": [
+   "polar",
+   "sf"
+  ],
+  "pi": "Un agent du Secret Service trouve le président mort, dans une ville idyllique qui cache un énorme secret. Le twist du premier épisode vaut tout.",
+  "w": "Silo, The Diplomat",
+  "r": 7.6
+ },
+ {
+  "id": "fleishman",
+  "ti": "Fleishman Is in Trouble",
+  "p": "disney",
+  "t": "s",
+  "y": 2022,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "drame"
+  ],
+  "pi": "Un médecin new-yorkais fraîchement divorcé, une ex qui disparaît. Jesse Eisenberg, Claire Danes, et un vrai regard sur le couple.",
+  "w": "The Undoing, Revolutionary Road",
+  "g": 1,
+  "r": 7.3
+ },
+ {
+  "id": "dying",
+  "ti": "Dying for Sex",
+  "p": "disney",
+  "t": "s",
+  "y": 2025,
+  "f": "8 épisodes de 30 min",
+  "l": "mini",
+  "m": [
+   "rire",
+   "drame",
+   "larmes"
+  ],
+  "pi": "Michelle Williams, condamnée, quitte son mari pour enfin vivre sa vie. Drôle, cru et tendre à la fois.",
+  "w": "Hacks, Tully",
+  "g": 1,
+  "r": 7.6
+ },
+ {
+  "id": "theater",
+  "ti": "Theater Camp",
+  "p": "disney",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 34",
+  "l": "court",
+  "m": [
+   "rire"
+  ],
+  "pi": "Un camp de théâtre pour ados au bord de la faillite, filmé en faux documentaire. Hilarant pour qui aime les comédies musicales.",
+  "w": "Bottoms, Booksmart",
+  "g": 1,
+  "r": 6.7
+ },
+ {
+  "id": "rye-lane",
+  "ti": "Toi & Moi ?",
+  "or": "Rye Lane",
+  "p": "disney",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 22",
+  "l": "court",
+  "m": [
+   "rire"
+  ],
+  "pi": "Deux inconnus qui sortent de rupture passent une journée à arpenter le sud de Londres. La comédie romantique la plus joyeuse de ces dernières années, avec David Jonsson (Industry).",
+  "w": "Industry, About Time",
+  "g": 1,
+  "r": 7.2
+ },
+ {
+  "id": "res-dogs",
+  "ti": "Reservation Dogs",
+  "p": "disney",
+  "t": "s",
+  "y": 2021,
+  "f": "3 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire",
+   "drame"
+  ],
+  "pi": "Quatre ados d'une réserve de l'Oklahoma rêvent de partir en Californie. Coproduit par Taika Waititi, drôle et très beau.",
+  "w": "The Bear, Sorry to Bother You",
+  "g": 1,
+  "r": 8.1
+ },
+ {
+  "id": "chinatown",
+  "ti": "Interior Chinatown",
+  "p": "disney",
+  "t": "s",
+  "y": 2024,
+  "f": "10 épisodes",
+  "l": "mini",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Un figurant coincé au fond d'une série policière découvre qu'il peut en devenir le héros. Méta, malin et très drôle.",
+  "w": "The Studio, Sorry to Bother You",
+  "g": 1,
+  "r": 6.9
+ },
+ {
+  "id": "banner",
+  "ti": "Under the Banner of Heaven",
+  "p": "disney",
+  "t": "s",
+  "y": 2022,
+  "f": "7 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Andrew Garfield, inspecteur mormon, enquête sur le meurtre d'une mère et de son bébé au sein de sa propre Église. D'après une histoire vraie.",
+  "w": "Mare of Easttown, The Staircase",
+  "g": 1,
+  "r": 7.6
+ },
+ {
+  "id": "prey",
+  "ti": "Prey",
+  "p": "disney",
+  "t": "f",
+  "y": 2022,
+  "f": "1 h 40",
+  "l": "court",
+  "m": [
+   "action"
+  ],
+  "pi": "En 1719, une jeune guerrière comanche affronte un Predator. Le meilleur de la saga depuis l'original, sorti directement en streaming.",
+  "w": "Predator: Badlands, Predator: Killer of Killers",
+  "g": 1,
+  "r": 7.2
+ },
+ {
+  "id": "no-one",
+  "ti": "No One Will Save You",
+  "p": "disney",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 33",
+  "l": "court",
+  "m": [
+   "sf",
+   "action"
+  ],
+  "pi": "Une jeune femme isolée affronte seule une invasion extraterrestre chez elle, presque sans un mot de dialogue. Ingénieux et haletant.",
+  "w": "A Quiet Place, Arrival",
+  "g": 1,
+  "r": 6.3
+ },
+ {
+  "id": "boston",
+  "ti": "L'Étrangleur de Boston",
+  "or": "Boston Strangler",
+  "p": "disney",
+  "t": "f",
+  "y": 2023,
+  "f": "1 h 52",
+  "l": "court",
+  "m": [
+   "polar"
+  ],
+  "pi": "Keira Knightley, journaliste des années 60, relie des meurtres que la police refuse de voir. Une enquête à l'ancienne.",
+  "w": "Zodiac, The Staircase",
+  "r": 6.6
+ },
+ {
+  "id": "fire-island",
+  "ti": "Fire Island",
+  "p": "disney",
+  "t": "f",
+  "y": 2022,
+  "f": "1 h 45",
+  "l": "court",
+  "m": [
+   "rire"
+  ],
+  "pi": "Orgueil et Préjugés transposé dans une semaine de vacances entre amis gays sur Fire Island. Drôle, romantique et malin.",
+  "w": "Crazy Rich Asians, Bottoms",
+  "g": 1,
+  "r": 6.6
+ },
+ {
+  "id": "unknown",
+  "ti": "Un parfait inconnu",
+  "or": "A Complete Unknown",
+  "p": "disney",
+  "t": "f",
+  "y": 2024,
+  "f": "2 h 21",
+  "l": "long",
+  "m": [
+   "drame"
+  ],
+  "pi": "Timothée Chalamet, bluffant, en jeune Bob Dylan qui débarque à New York en 1961 et finit par électrifier Newport.",
+  "w": "Rocketman, Elvis, La La Land",
+  "r": 7.3
+ },
+ {
+  "id": "summer-soul",
+  "ti": "Summer of Soul",
+  "p": "disney",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 58",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Les images oubliées du festival de Harlem en 1969 (Nina Simone, Stevie Wonder…), restées cinquante ans dans une cave. Un documentaire oscarisé, euphorisant.",
+  "w": "Sinners, Elvis",
+  "g": 1,
+  "r": 8
+ },
+ {
+  "id": "sound",
+  "ti": "Sound of Metal",
+  "p": "prime",
+  "t": "f",
+  "y": 2019,
+  "f": "2 h 00",
+  "l": "court",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Riz Ahmed, batteur de metal qui perd l'audition du jour au lendemain. Le travail du son est inoubliable.",
+  "w": "Sing Sing, The Iron Claw",
+  "g": 1,
+  "r": 7.7
+ },
+ {
+  "id": "miami",
+  "ti": "One Night in Miami",
+  "p": "prime",
+  "t": "f",
+  "y": 2020,
+  "f": "1 h 54",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Une nuit de 1964 : Cassius Clay, Malcolm X, Sam Cooke et Jim Brown dans une chambre d'hôtel. Regina King à la réalisation.",
+  "w": "Ma Rainey's Black Bottom, Sinners",
+  "g": 1,
+  "r": 7.1
+ },
+ {
+  "id": "report",
+  "ti": "The Report",
+  "p": "prime",
+  "t": "f",
+  "y": 2019,
+  "f": "2 h 00",
+  "l": "court",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Adam Driver, enquêteur du Sénat, révèle le programme de torture de la CIA après le 11-Septembre. Un thriller fait de documents.",
+  "w": "Zero Dark Thirty, Lions for Lambs",
+  "g": 1,
+  "r": 7.2
+ },
+ {
+  "id": "good-omens",
+  "ti": "Good Omens",
+  "p": "prime",
+  "t": "s",
+  "y": 2019,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "rire",
+   "sf"
+  ],
+  "pi": "Un ange et un démon (David Tennant et Michael Sheen), amis depuis la nuit des temps, tentent d'empêcher l'Apocalypse. Très british.",
+  "w": "Hot Fuzz, Paddington",
+  "r": 8
+ },
+ {
+  "id": "devils-hour",
+  "ti": "The Devil's Hour",
+  "p": "prime",
+  "t": "s",
+  "y": 2022,
+  "f": "3 saisons",
+  "l": "saga",
+  "m": [
+   "polar"
+  ],
+  "pi": "Une assistante sociale se réveille chaque nuit à 3 h 33, et Peter Capaldi semble en savoir long. Thriller anglais très prenant.",
+  "w": "Sharper, Black Mirror",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "patriot",
+  "ti": "Patriot",
+  "p": "prime",
+  "t": "s",
+  "y": 2015,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "polar",
+   "rire"
+  ],
+  "pi": "Un agent secret dépressif, infiltré comme ingénieur en tuyauterie, chante ses missions en chansons folk. L'espionnage le plus décalé qui soit, et un culte confidentiel.",
+  "w": "Slow Horses, In Bruges",
+  "g": 1,
+  "r": 8.2
+ },
+ {
+  "id": "undone",
+  "ti": "Undone",
+  "p": "prime",
+  "t": "s",
+  "y": 2019,
+  "f": "2 saisons · épisodes de 22 min",
+  "l": "saga",
+  "m": [
+   "sf",
+   "drame",
+   "larmes"
+  ],
+  "pi": "Après un accident, une jeune femme découvre qu'elle peut voyager dans le temps pour sauver son père. Animation en rotoscopie, magnifique.",
+  "w": "Severance, Everything Everywhere All at Once",
+  "g": 1,
+  "r": 8.1
+ },
+ {
+  "id": "forever",
+  "ti": "Forever",
+  "p": "prime",
+  "t": "s",
+  "y": 2018,
+  "f": "8 épisodes de 30 min",
+  "l": "mini",
+  "m": [
+   "rire"
+  ],
+  "pi": "Maya Rudolph et Fred Armisen, couple routinier, découvrent que l'au-delà ressemble beaucoup à leur vie d'avant. Une petite merveille sur le couple.",
+  "w": "Groundhog Day, Palm Springs",
+  "g": 1,
+  "r": 7.1
+ },
+ {
+  "id": "loop",
+  "ti": "Tales from the Loop",
+  "p": "prime",
+  "t": "s",
+  "y": 2020,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "sf",
+   "drame",
+   "larmes"
+  ],
+  "pi": "Une petite ville vit au-dessus d'une machine qui rend possible l'impossible. Adapté des tableaux de Simon Stålenhag : contemplatif et sublime.",
+  "w": "Station Eleven, Arrival",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "blow",
+  "ti": "Blow the Man Down",
+  "p": "prime",
+  "t": "f",
+  "y": 2019,
+  "f": "1 h 31",
+  "l": "court",
+  "m": [
+   "polar",
+   "rire"
+  ],
+  "pi": "Deux sœurs d'un port de pêche du Maine doivent cacher un corps, et les dames respectables du village ont leurs propres secrets. Petit polar noir et malicieux.",
+  "w": "No Country for Old Men, Manchester by the Sea",
+  "g": 1,
+  "r": 6.3
+ },
+ {
+  "id": "vast",
+  "ti": "The Vast of Night",
+  "p": "prime",
+  "t": "f",
+  "y": 2019,
+  "f": "1 h 29",
+  "l": "court",
+  "m": [
+   "sf"
+  ],
+  "pi": "Nouveau-Mexique, années 50 : une standardiste et un animateur radio captent un son inexplicable. Une SF fauchée et virtuose.",
+  "w": "Arrival, Station Eleven",
+  "g": 1,
+  "r": 6.3
+ },
+ {
+  "id": "remorse",
+  "ti": "Sans aucun remords",
+  "or": "Without Remorse",
+  "p": "prime",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 49",
+  "l": "court",
+  "m": [
+   "action"
+  ],
+  "pi": "Michael B. Jordan en commando qui venge sa femme, dans l'univers Tom Clancy de Jack Ryan. Efficace, pour Quentin.",
+  "w": "Jack Ryan, Reacher",
+  "r": 5.8
+ },
+ {
+  "id": "ricardos",
+  "ti": "Being the Ricardos",
+  "p": "prime",
+  "t": "f",
+  "y": 2021,
+  "f": "2 h 05",
+  "l": "long",
+  "m": [
+   "drame"
+  ],
+  "pi": "Une semaine de tournage de « I Love Lucy » où tout menace de s'effondrer. Nicole Kidman, Javier Bardem, dialogues signés Aaron Sorkin.",
+  "w": "The Studio, Elvis",
+  "r": 6.6
+ },
+ {
+  "id": "brittany",
+  "ti": "Brittany Runs a Marathon",
+  "p": "prime",
+  "t": "f",
+  "y": 2019,
+  "f": "1 h 44",
+  "l": "court",
+  "m": [
+   "rire",
+   "larmes"
+  ],
+  "pi": "Une New-Yorkaise qui se néglige décide de courir le marathon. Drôle, honnête et vraiment touchant.",
+  "w": "Bridesmaids, Tully",
+  "g": 1,
+  "r": 6.7
+ },
+ {
+  "id": "tender-bar",
+  "ti": "The Tender Bar",
+  "p": "prime",
+  "t": "f",
+  "y": 2021,
+  "f": "1 h 46",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "Un garçon de Long Island grandit dans le bar de son oncle, Ben Affleck au meilleur de sa forme. Réalisé par George Clooney.",
+  "w": "The Holdovers, The Descendants",
+  "g": 1,
+  "r": 6.7
+ },
+ {
+  "id": "road",
+  "ti": "Road House",
+  "p": "prime",
+  "t": "f",
+  "y": 2024,
+  "f": "2 h 01",
+  "l": "long",
+  "m": [
+   "action"
+  ],
+  "pi": "Jake Gyllenhaal, ex-combattant de l'UFC, videur dans un bar des Keys. Du muscle et de l'humour, sans prétention.",
+  "w": "Man on Fire, L'Arme fatale",
+  "r": 6.2
+ }
+]

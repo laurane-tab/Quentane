@@ -1,0 +1,12 @@
+{
+  "appId": "fr.cineclub.app",
+  "appName": "Ciné-club",
+  "webDir": "www",
+  "backgroundColor": "#2a0710",
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "backgroundColor": "#2a0710"
+  }
+}
