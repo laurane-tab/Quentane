@@ -24,16 +24,18 @@ npx serve www -l 5173
 ```
 Puis ouvrez http://localhost:5173. Tout fonctionne, sans synchronisation.
 
-## 2. Synchroniser les « On l'a vu » entre vos deux téléphones (10 min, gratuit)
+## 2. Synchroniser nos deux téléphones (10 min, gratuit)
 
 1. Créez un compte et un projet sur https://supabase.com (offre gratuite).
 2. SQL Editor > New query : collez le contenu de `supabase.sql`, puis Run.
-3. Project Settings > API : copiez « Project URL » et la clé « anon public ».
-4. Dans `www/config.js`, remplissez `supabaseUrl`, `supabaseAnonKey` et un `coupleCode`
-   secret d'au moins 16 caractères (le même sur vos deux appareils, c'est-à-dire dans la même app).
+3. Project Settings > API : copiez « Project URL » et la clé publique (« anon public » ou « publishable »).
+   Jamais la clé « service_role » ou « secret ».
+4. Mettez-les dans `www/config.js` (`supabaseUrl`, `supabaseAnonKey`).
+5. Dans l'app, onglet « Vus », tapez votre code secret commun (16 caractères minimum),
+   le même sur les deux téléphones. Il reste sur l'appareil : il n'est écrit nulle part dans le site,
+   et la base ne montre rien à qui ne le connaît pas.
 
-L'app affiche alors « Synchronisé entre nos appareils » sous le titre, et une coche faite
-par l'un apparaît chez l'autre en quelques secondes.
+Les « On l'a vu » et le carnet (ajouts, notes, avis) sont alors partagés entre les deux téléphones.
 
 ## 3. Option A : web app installable (recommandé, gratuit, 10 min)
 

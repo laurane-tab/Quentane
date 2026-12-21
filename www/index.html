@@ -131,6 +131,15 @@ a{color:inherit}
 .fgrid .chkl{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink);font-weight:500}
 .fgrid .chkl input{width:20px;height:20px;accent-color:var(--accent)}
 .vtools{display:grid;gap:10px;margin:16px 0 6px}
+.syncbox{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-size:14px;color:var(--mute)}
+.syncbox:empty{display:none}
+.syncbox b{color:var(--ink)}
+.syncbox form{display:flex;gap:8px;margin-top:10px}
+.syncbox input{flex:1;height:42px;font:inherit;font-size:16px;border:1px solid var(--line2);border-radius:12px;padding:0 12px;background:var(--page);color:var(--ink);outline:none}
+.syncbox .btn{min-height:42px}
+.syncbox .ok{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
+.syncbox .ok i{width:9px;height:9px;border-radius:50%;background:#2fae6b;flex:none}
+.syncbox .ko i{background:#d9822b}
 .vyear{display:flex;align-items:baseline;justify-content:space-between;margin:18px 0 8px;font-weight:800;font-size:20px}
 .vyear span{font-size:13px;font-weight:500;color:var(--dim)}
 .vgrid{display:grid;gap:8px}
@@ -358,7 +367,6 @@ a{color:inherit}
     <div class="ptitle">
       <h1>Déjà vus</h1>
       <p id="seensub"></p>
-      <span class="syncline" id="sync" hidden><i></i><span></span></span>
     </div>
     <div class="cols"><div class="side">
       <form class="addc" id="add-f" autocomplete="off">
@@ -378,6 +386,7 @@ a{color:inherit}
         </details>
         <button class="btn btn-p btn-w" type="submit">Ajouter au carnet</button>
       </form>
+      <div class="syncbox" id="syncbox"></div>
       <div class="vtools">
         <label class="sfield"><svg><use href="#i-search"/></svg><input id="vq" type="search" placeholder="Chercher dans le carnet…" aria-label="Chercher dans le carnet" autocomplete="off"></label>
         <div class="hscroll" id="v-chips"></div>
@@ -425,7 +434,7 @@ a{color:inherit}
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script>
 <script src="config.js"></script>
 <script>
 {
@@ -441,8 +450,12 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 let seen={};try{seen=JSON.parse(localStorage.getItem("cineclub-vu")||"{}")}catch(e){}
 // Synchronisation des « vus » entre nos deux téléphones (Supabase, optionnelle)
 const C=window.CINECLUB_CONFIG||{};
-const sb=(C.supabaseUrl&&C.supabaseAnonKey&&window.supabase)?window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey):null;
-const couple=C.coupleCode||"";
+// Le code secret commun est tapé dans l'app (jamais écrit dans le site public) et gardé sur l'appareil.
+let couple="";try{couple=localStorage.getItem("cineclub-couple")||""}catch(e){}
+const canSync=!!(C.supabaseUrl&&C.supabaseAnonKey);
+let sb=null;
+const connect=()=>{sb=(canSync&&couple&&window.supabase)?window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{global:{headers:{"x-couple":couple}},auth:{persistSession:false}}):null};
+connect();
 const save=id=>{try{localStorage.setItem("cineclub-vu",JSON.stringify(seen))}catch(e){}
   if(sb&&couple&&id){(seen[id]?sb.from("vus").upsert({couple,id,vu_le:new Date().toISOString()}):sb.from("vus").delete().eq("couple",couple).eq("id",id)).then(()=>{},()=>{})}};
 let saved={};try{saved=JSON.parse(localStorage.getItem("cineclub-etat")||"{}")}catch(e){}
@@ -723,27 +736,46 @@ $("q").value=S.q;$("hide").checked=S.hide;
 $("q").addEventListener("input",e=>{S.q=e.target.value;explore();snap()});
 $("hide").addEventListener("change",e=>{S.hide=e.target.checked;render()});
 
-const syncLine=t=>{const el=$("sync");el.hidden=!t;el.querySelector("span").textContent=t};
-async function pull(){if(!sb||!couple){syncLine("");return}
-  const {data,error}=await sb.from("vus").select("id").eq("couple",couple);
-  if(error){syncLine("Synchronisation indisponible pour l'instant");return}
-  const nx={};(data||[]).forEach(r=>nx[r.id]=true);
-  Object.keys(seen).filter(k=>seen[k]&&!nx[k]).forEach(k=>{nx[k]=true;sb.from("vus").upsert({couple,id:k,vu_le:new Date().toISOString()}).then(()=>{},()=>{})});
-  seen=nx;try{localStorage.setItem("cineclub-vu",JSON.stringify(seen))}catch(e){}
-  const cj=await sb.from("carnet").select("data").eq("couple",couple);
-  if(!cj.error){const remote={};(cj.data||[]).forEach(r=>{if(r.data&&r.data.id)remote[r.data.id]=r.data});
+/* ---------- Synchronisation entre nos deux téléphones ---------- */
+let syncState="";   // "", "ok", "erreur"
+const syncBox=()=>{const el=$("syncbox");
+  if(!canSync){el.innerHTML="";return}
+  if(!couple){el.innerHTML=`<b>Synchroniser nos deux téléphones</b><br>Tapez votre code secret commun (le même sur les deux téléphones, 16 caractères minimum).
+    <form id="cc-f" autocomplete="off"><input id="cc" type="password" minlength="16" placeholder="Code secret commun" aria-label="Code secret commun" autocapitalize="off" spellcheck="false"><button class="btn btn-p">Activer</button></form>`;
+    $("cc-f").onsubmit=e=>{e.preventDefault();const v=$("cc").value.trim();if(v.length<16){toast("16 caractères minimum");return}
+      couple=v;try{localStorage.setItem("cineclub-couple",v)}catch(_){}connect();syncState="";syncBox();pull(true)};return}
+  el.innerHTML=`<div class="ok ${syncState==="erreur"?"ko":""}"><i></i>${syncState==="erreur"?"Synchronisation indisponible pour l'instant":syncState==="ok"?"Synchronisé entre nos téléphones":"Synchronisation…"}</div>
+    <button class="lnk" id="cc-x">Changer de code</button>`;
+  $("cc-x").onclick=()=>{if(!confirm("Oublier le code sur ce téléphone ? Rien n'est effacé, ni ici ni dans la base."))return;couple="";try{localStorage.removeItem("cineclub-couple")}catch(_){}connect();syncState="";syncBox()};
+};
+let pulling=false;
+async function pull(first){if(!sb||!couple||pulling){syncBox();return}pulling=true;
+  try{
+    const v=await sb.from("vus").select("id").eq("couple",couple);
+    if(v.error)throw v.error;
+    const nx={};(v.data||[]).forEach(r=>nx[r.id]=true);
+    // ce qui n'a été coché que sur ce téléphone part vers la base
+    Object.keys(seen).filter(k=>seen[k]&&!nx[k]).forEach(k=>{nx[k]=true;sb.from("vus").upsert({couple,id:k,vu_le:new Date().toISOString()}).then(()=>{},()=>{})});
+    seen=nx;try{localStorage.setItem("cineclub-vu",JSON.stringify(seen))}catch(e){}
+    const cj=await sb.from("carnet").select("data").eq("couple",couple);
+    if(cj.error)throw cj.error;
+    const remote={};(cj.data||[]).forEach(r=>{if(r.data&&r.data.id)remote[r.data.id]=r.data});
     Object.values(remote).forEach(r=>{if(!J[r.id]||(J[r.id].u||0)<(r.u||0))J[r.id]=r});
     Object.values(J).forEach(l=>{if(!remote[l.id]||(remote[l.id].u||0)<(l.u||0))saveJ(l)});
-    try{localStorage.setItem("cineclub-carnet",JSON.stringify(J))}catch(e){}}
-  syncLine("Synchronisé entre nos appareils");render()}
+    try{localStorage.setItem("cineclub-carnet",JSON.stringify(J))}catch(e){}
+    if(first&&syncState!=="ok")toast("Synchronisation activée ✓");
+    syncState="ok";
+  }catch(e){syncState="erreur"}
+  pulling=false;render();syncBox();
+}
 async function start(){
   try{const r=await fetch((C.titlesUrl||"titles.json")+"?v="+Date.now(),{cache:"no-store"});D=await r.json()}
   catch(e){try{const r=await fetch("titles.json");D=await r.json()}catch(_){}}
   try{const r=await fetch("vus.json");HB=await r.json()}catch(e){HB=[]}
   if(!S.cur||!D.some(d=>d.id===S.cur))S.cur=(pool()[Math.floor(Math.random()*pool().length)]||{}).id||null;
-  fillNames();go(S.tab,false);pull();
-  if(sb&&couple){sb.channel("vus-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"vus",filter:"couple=eq."+couple},()=>pull()).subscribe();
-    sb.channel("carnet-"+couple).on("postgres_changes",{event:"*",schema:"public",table:"carnet",filter:"couple=eq."+couple},()=>pull()).subscribe()}
+  fillNames();go(S.tab,false);syncBox();pull();
+  // mise à jour régulière tant que l'app est ouverte (toutes les 30 s), et à chaque retour dans l'app
+  setInterval(()=>{if(!document.hidden)pull()},30000);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 }
 // Bouton « Installer l'app » (Chrome / Android / ordinateur)
