@@ -298,6 +298,37 @@
   "r": 6.6
  },
  {
+  "id": "pluribus",
+  "ti": "Pluribus",
+  "p": "apple",
+  "t": "s",
+  "y": 2025,
+  "f": "9 épisodes",
+  "l": "mini",
+  "m": [
+   "sf",
+   "drame"
+  ],
+  "pi": "Un virus rend l'humanité entière heureuse et unie… sauf une romancière grincheuse d'Albuquerque. Vince Gilligan (Breaking Bad) et Rhea Seehorn, fascinant.",
+  "w": "Severance, Station Eleven"
+ },
+ {
+  "id": "platonic",
+  "ti": "Platonic",
+  "p": "apple",
+  "t": "s",
+  "y": 2023,
+  "f": "2 saisons · épisodes de 30 min",
+  "l": "saga",
+  "m": [
+   "rire"
+  ],
+  "pi": "Seth Rogen et Rose Byrne, meilleurs amis de fac, se retrouvent à quarante ans et font n'importe quoi ensemble. Léger et très drôle.",
+  "w": "Forgetting Sarah Marshall, Hacks",
+  "g": 1,
+  "r": 7
+ },
+ {
   "id": "barry",
   "ti": "Barry",
   "p": "hbo",
@@ -1032,6 +1063,87 @@
   "r": 7.3
  },
  {
+  "id": "one-day",
+  "ti": "Un jour",
+  "or": "One Day",
+  "p": "netflix",
+  "t": "s",
+  "y": 2024,
+  "f": "14 épisodes de 30 min",
+  "l": "mini",
+  "m": [
+   "larmes",
+   "drame"
+  ],
+  "pi": "Emma et Dexter, rencontrés le soir de leur diplôme, retrouvés chaque 15 juillet pendant vingt ans. D'après le roman de David Nicholls : on rit, puis on pleure beaucoup.",
+  "w": "About Time, The Time Traveler's Wife",
+  "r": 8
+ },
+ {
+  "id": "dept-q",
+  "ti": "Department Q",
+  "p": "netflix",
+  "t": "s",
+  "y": 2025,
+  "f": "9 épisodes",
+  "l": "mini",
+  "m": [
+   "polar"
+  ],
+  "pi": "Un inspecteur d'Édimbourg, brillant et odieux, relégué au sous-sol avec les affaires classées, rouvre la disparition d'une procureure. Polar écossais très addictif.",
+  "w": "Slow Horses, Mare of Easttown",
+  "g": 1,
+  "r": 7.8
+ },
+ {
+  "id": "eric",
+  "ti": "Eric",
+  "p": "netflix",
+  "t": "s",
+  "y": 2024,
+  "f": "6 épisodes",
+  "l": "mini",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "New York, années 80 : le fils d'un marionnettiste de télé disparaît, et le père se persuade que la marionnette géante qu'il dessine le ramènera. Benedict Cumberbatch.",
+  "w": "Adolescence, The Night Of",
+  "g": 1,
+  "r": 7.1
+ },
+ {
+  "id": "bodkin",
+  "ti": "Bodkin",
+  "p": "netflix",
+  "t": "s",
+  "y": 2024,
+  "f": "7 épisodes",
+  "l": "mini",
+  "m": [
+   "rire",
+   "polar"
+  ],
+  "pi": "Des podcasteurs américains débarquent dans un village irlandais pour enquêter sur une vieille disparition ; une journaliste londonienne cynique les accompagne. Drôle et malin.",
+  "w": "The Banshees of Inisherin, Glass Onion",
+  "g": 1,
+  "r": 6.9
+ },
+ {
+  "id": "too-much",
+  "ti": "Too Much",
+  "p": "netflix",
+  "t": "s",
+  "y": 2025,
+  "f": "10 épisodes",
+  "l": "mini",
+  "m": [
+   "rire"
+  ],
+  "pi": "Une New-Yorkaise qui fuit sa rupture à Londres tombe sur un musicien anglais un peu cassé. La comédie romantique de Lena Dunham, imparfaite et attachante.",
+  "w": "Forgetting Sarah Marshall, Notting Hill"
+ },
+ {
   "id": "is-this",
   "ti": "Is This Thing On?",
   "p": "disney",
@@ -1326,6 +1438,21 @@
   "r": 8
  },
  {
+  "id": "lowdown",
+  "ti": "The Lowdown",
+  "p": "disney",
+  "t": "s",
+  "y": 2025,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "polar"
+  ],
+  "pi": "Ethan Hawke, libraire et journaliste-citoyen à Tulsa, tire un fil qui remonte jusqu'aux puissants de la ville. Du créateur de Reservation Dogs, très bien écrit.",
+  "w": "Bad Monkey, The Nice Guys",
+  "g": 1
+ },
+ {
   "id": "sound",
   "ti": "Sound of Metal",
   "p": "prime",
@@ -1587,5 +1714,294 @@
   "pi": "Jake Gyllenhaal, ex-combattant de l'UFC, videur dans un bar des Keys. Du muscle et de l'humour, sans prétention.",
   "w": "Man on Fire, L'Arme fatale",
   "r": 6.2
+ },
+ {
+  "id": "etoile",
+  "ti": "Étoile",
+  "p": "prime",
+  "t": "s",
+  "y": 2025,
+  "f": "8 épisodes",
+  "l": "mini",
+  "m": [
+   "rire"
+  ],
+  "pi": "Deux grandes compagnies de ballet, l'une à Paris, l'autre à New York, échangent leurs danseurs vedettes pour survivre. Par la créatrice de Mrs. Maisel, avec Charlotte Gainsbourg.",
+  "w": "The Devil Wears Prada, Hacks"
+ },
+ {
+  "id": "bureau",
+  "ti": "Le Bureau des Légendes",
+  "p": "autre",
+  "ou": "Canal+",
+  "t": "s",
+  "y": 2015,
+  "f": "5 saisons",
+  "l": "saga",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Les agents clandestins de la DGSE, entre Paris, la Syrie et l'Iran. La meilleure série d'espionnage française, sans discussion.",
+  "w": "The Night Manager, Slow Horses, Black Doves",
+  "r": 8.6
+ },
+ {
+  "id": "argent-sang",
+  "ti": "D'argent et de sang",
+  "p": "autre",
+  "ou": "Canal+",
+  "t": "s",
+  "y": 2023,
+  "f": "12 épisodes",
+  "l": "saga",
+  "m": [
+   "polar"
+  ],
+  "pi": "L'arnaque du siècle à la taxe carbone, et le douanier obstiné qui la remonte. Xavier Giannoli, Vincent Lindon : un thriller financier à la française.",
+  "w": "Industry, Succession",
+  "g": 1,
+  "r": 7.6
+ },
+ {
+  "id": "paris-police",
+  "ti": "Paris Police 1900",
+  "p": "autre",
+  "ou": "Canal+",
+  "t": "s",
+  "y": 2021,
+  "f": "2 saisons",
+  "l": "saga",
+  "m": [
+   "polar"
+  ],
+  "pi": "Paris en pleine affaire Dreyfus, une malle retrouvée dans la Seine et une police gangrenée. Sombre, luxueux et addictif.",
+  "w": "Peaky Blinders, Gangs of New York",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "therapie",
+  "ti": "En thérapie",
+  "p": "autre",
+  "ou": "Arte (replay selon les périodes)",
+  "t": "s",
+  "y": 2021,
+  "f": "2 saisons · épisodes de 25 min",
+  "l": "saga",
+  "m": [
+   "drame"
+  ],
+  "pi": "Frédéric Pierrot, psychanalyste, reçoit cinq patients au lendemain des attentats de 2015. Un épisode, une séance : impossible de s'arrêter.",
+  "w": "Shrinking, The Night Of",
+  "r": 7.9
+ },
+ {
+  "id": "before",
+  "ti": "Before Sunset et Before Midnight",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2004,
+  "f": "1 h 20 et 1 h 49",
+  "l": "court",
+  "m": [
+   "larmes",
+   "rire"
+  ],
+  "pi": "Jesse et Céline, neuf ans puis dix-huit ans après Before Sunrise : à Paris, puis en Grèce. La plus belle trilogie romantique du cinéma, à finir à deux.",
+  "w": "Before Sunrise",
+  "r": 8.1
+ },
+ {
+  "id": "eternal",
+  "ti": "Eternal Sunshine of the Spotless Mind",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2004,
+  "f": "1 h 48",
+  "l": "court",
+  "m": [
+   "sf",
+   "larmes"
+  ],
+  "pi": "Après leur rupture, Clementine fait effacer Joel de sa mémoire ; il décide d'en faire autant, puis change d'avis en pleine opération. Jim Carrey et Kate Winslet.",
+  "w": "About Time, The Lake House",
+  "r": 8.3
+ },
+ {
+  "id": "social-network",
+  "ti": "The Social Network",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2010,
+  "f": "2 h 00",
+  "l": "court",
+  "m": [
+   "drame"
+  ],
+  "pi": "La naissance de Facebook et les procès qui ont suivi. Fincher et Sorkin, dialogues à la mitraillette.",
+  "w": "Succession, Industry",
+  "r": 7.8
+ },
+ {
+  "id": "spotlight",
+  "ti": "Spotlight",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2015,
+  "f": "2 h 09",
+  "l": "long",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "L'équipe d'enquête du Boston Globe qui a révélé les abus couverts par l'Église. Oscar du meilleur film, captivant de bout en bout.",
+  "w": "Zodiac, The Night Of",
+  "r": 8.1
+ },
+ {
+  "id": "parasite",
+  "ti": "Parasite",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2019,
+  "f": "2 h 12",
+  "l": "long",
+  "m": [
+   "polar",
+   "rire"
+  ],
+  "pi": "Une famille pauvre s'infiltre, un par un, au service d'une famille riche de Séoul. Palme d'or et Oscar, et un virage qu'il vaut mieux ne pas connaître.",
+  "w": "Mickey 17, Snowpiercer",
+  "r": 8.5
+ },
+ {
+  "id": "anatomie",
+  "ti": "Anatomie d'une chute",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2023,
+  "f": "2 h 31",
+  "l": "long",
+  "m": [
+   "polar",
+   "drame"
+  ],
+  "pi": "Un homme meurt en tombant de son chalet ; sa femme, romancière, est accusée. Le procès devient celui de leur couple. Palme d'or de Justine Triet.",
+  "w": "The Undoing, Portrait de la jeune fille en feu",
+  "r": 7.7
+ },
+ {
+  "id": "memories",
+  "ti": "Memories of Murder",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2003,
+  "f": "2 h 12",
+  "l": "long",
+  "m": [
+   "polar"
+  ],
+  "pi": "Deux flics de campagne dépassés traquent le premier tueur en série de Corée du Sud. Le Zodiac de Bong Joon-ho, drôle et terrifiant.",
+  "w": "Zodiac, Mickey 17",
+  "g": 1,
+  "r": 8.1
+ },
+ {
+  "id": "sing-street",
+  "ti": "Sing Street",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2016,
+  "f": "1 h 46",
+  "l": "court",
+  "m": [
+   "rire",
+   "larmes"
+  ],
+  "pi": "Dublin, 1985 : un ado monte un groupe de rock pour impressionner une fille. Par le réalisateur de Flora and Son, une pure joie avec une bande-son géniale.",
+  "w": "CODA, La La Land",
+  "g": 1,
+  "r": 7.9
+ },
+ {
+  "id": "sideways",
+  "ti": "Sideways",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2004,
+  "f": "2 h 06",
+  "l": "long",
+  "m": [
+   "rire",
+   "drame"
+  ],
+  "pi": "Deux amis quadragénaires partent une semaine dans les vignobles californiens avant un mariage. Par Alexander Payne, le réalisateur de The Holdovers.",
+  "w": "The Holdovers, The Descendants",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "drive-my-car",
+  "ti": "Drive My Car",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2021,
+  "f": "2 h 59",
+  "l": "long",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Un metteur en scène veuf et la jeune chauffeuse qu'on lui impose, sur les routes d'Hiroshima. Long, lent et inoubliable.",
+  "w": "Past Lives, Aftersun",
+  "g": 1,
+  "r": 7.5
+ },
+ {
+  "id": "lobster",
+  "ti": "The Lobster",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2015,
+  "f": "1 h 59",
+  "l": "court",
+  "m": [
+   "sf",
+   "rire"
+  ],
+  "pi": "Dans un futur proche, les célibataires ont 45 jours pour trouver l'amour, sinon ils sont changés en animal. Le premier Lanthimos en anglais, absurde et mordant.",
+  "w": "Poor Things, Bugonia",
+  "g": 1,
+  "r": 7.1
+ },
+ {
+  "id": "perfect-days",
+  "ti": "Perfect Days",
+  "p": "autre",
+  "ou": "À louer en VOD",
+  "t": "f",
+  "y": 2023,
+  "f": "2 h 04",
+  "l": "long",
+  "m": [
+   "drame",
+   "larmes"
+  ],
+  "pi": "Le quotidien d'un agent d'entretien des toilettes publiques de Tokyo, entre cassettes, livres et arbres. Wim Wenders, d'une douceur rare.",
+  "w": "Past Lives, Lost in Translation",
+  "g": 1,
+  "r": 7.9
  }
 ]

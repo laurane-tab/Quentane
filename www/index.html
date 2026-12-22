@@ -160,7 +160,7 @@ a{color:inherit}
 
 /* ---------- Logos et badges ---------- */
 .plogo{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:700;color:#fff;background:var(--pc);white-space:nowrap}
-.p-netflix{--pc:var(--nf)}.p-hbo{--pc:var(--hbo)}.p-disney{--pc:var(--dp)}.p-prime{--pc:var(--pv)}.p-apple{--pc:var(--at)}
+.p-netflix{--pc:var(--nf)}.p-hbo{--pc:var(--hbo)}.p-disney{--pc:var(--dp)}.p-prime{--pc:var(--pv)}.p-apple{--pc:var(--at)}.p-autre{--pc:#b39b8a}
 .imdb{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;background:#f5c518;color:#111;text-decoration:none;white-space:nowrap}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;background:#f1e8df;color:var(--ink)}
@@ -437,7 +437,7 @@ a{color:inherit}
 <script src="config.js"></script>
 <script>
 {
-const P={netflix:["Netflix","p-netflix","var(--nf)","N"],hbo:["HBO Max","p-hbo","var(--hbo)","HBO"],disney:["Disney+","p-disney","var(--dp)","D+"],prime:["Prime Video","p-prime","var(--pv)","PV"],apple:["Apple TV","p-apple","var(--at)","tv"]};
+const P={netflix:["Netflix","p-netflix","var(--nf)","N"],hbo:["HBO Max","p-hbo","var(--hbo)","HBO"],disney:["Disney+","p-disney","var(--dp)","D+"],prime:["Prime Video","p-prime","var(--pv)","PV"],apple:["Apple TV","p-apple","var(--at)","tv"],autre:["Ailleurs","p-autre","#b39b8a","+"]};
 const MOODS={sf:"SF",action:"Action",rire:"Pour rire",gem:"Hidden Gem",polar:"Policier",drame:"Drame",larmes:"Tearing"};
 const LENS={court:"Film de moins de 2 h",long:"Film de plus de 2 h",mini:"Mini-série",saga:"Plusieurs saisons"};
 // p: plateforme, t: f(ilm)/s(érie), y: année, f: format, l: durée, m: thèmes, w: parce que…, a: liste À voir, n: nouveauté 2026, g: hidden gem, r: note IMDb, ad: date d'ajout
@@ -467,7 +467,8 @@ const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLo
 const refs=d=>d.w.split(",").map(x=>x.trim()).filter(Boolean);
 const same=(a,b)=>{a=norm(a);b=norm(b);if(!a||!b)return false;if(a===b)return true;const s=a.length<b.length?a:b,l=a.length<b.length?b:a;return s.length>=4&&(" "+l+" ").includes(" "+s+" ")};
 /* ---------- Petits morceaux d'interface ---------- */
-const logo=d=>`<span class="plogo ${P[d.p][1]}">${P[d.p][0]}</span>`;
+const pname=d=>P[d.p][0]+(d.ou?" · "+esc(d.ou):"");
+const logo=d=>`<span class="plogo ${P[d.p][1]}">${pname(d)}</span>`;
 const kind=d=>d.t==="f"?"Film":"Série";
 const note=d=>Number(d.r).toFixed(1).replace(".",",");
 const imdbUrl=d=>`https://www.imdb.com/find/?q=${encodeURIComponent((d.or&&!/^Saison/.test(d.or)?d.or:d.ti)+" "+d.y)}`;
@@ -478,7 +479,7 @@ const nFilters=()=>S.plat.length+(S.type!=="all")+(S.mood!=="all")+(S.len!=="all
 const fltChip=()=>{const n=nFilters();return `<button class="chip" data-open-filters><svg><use href="#i-sliders"/></svg>Filtres${n?` <b>${n}</b>`:""}</button>`};
 const platChips=()=>Object.entries(P).map(([k,v])=>chip("plat",k,v[0],S.plat.includes(k),v[2])).join("");
 
-const match=d=>(!S.plat.length||S.plat.includes(d.p))&&(S.type==="all"||d.t===S.type)&&(S.mood==="all"||(S.mood==="gem"?!!d.g:d.m.includes(S.mood)))&&(S.len==="all"||d.l===S.len)&&(!S.q||[d.ti,d.or,d.pi,d.w,d.f,P[d.p][0]].join(" ").toLowerCase().includes(S.q.toLowerCase()));
+const match=d=>(!S.plat.length||S.plat.includes(d.p))&&(S.type==="all"||d.t===S.type)&&(S.mood==="all"||(S.mood==="gem"?!!d.g:d.m.includes(S.mood)))&&(S.len==="all"||d.l===S.len)&&(!S.q||[d.ti,d.or,d.pi,d.w,d.f,P[d.p][0],d.ou||""].join(" ").toLowerCase().includes(S.q.toLowerCase()));
 const pool=()=>D.filter(d=>match(d)&&!seen[d.id]);
 
 /* ---------- Ce soir ---------- */
@@ -509,7 +510,7 @@ const draw=()=>{const p=pool().filter(d=>d.id!==S.cur);const q=p.length?p:pool()
 /* ---------- Explorer ---------- */
 const row=d=>{const v=!!seen[d.id];return `<article class="row${v&&S.tab!=="seen"?" seen":""}">
   <button class="rmain" data-open="${esc(d.id)}"><span class="thumb ${P[d.p][1]}">${P[d.p][3]}</span>
-  <span class="rtext"><b>${esc(d.ti)}</b><span class="m">${kind(d)} · ${d.y} · ${P[d.p][0]}${d.r?` · <span class="star">★ ${note(d)}</span>`:""}</span><span class="w">Parce qu'on a aimé ${esc(d.w)}</span></span></button>
+  <span class="rtext"><b>${esc(d.ti)}</b><span class="m">${kind(d)} · ${d.y} · ${pname(d)}${d.r?` · <span class="star">★ ${note(d)}</span>`:""}</span><span class="w">Parce qu'on a aimé ${esc(d.w)}</span></span></button>
   <button class="chk" data-seen="${esc(d.id)}" aria-pressed="${v}" aria-label="${v?"Retirer des vus":"Marquer comme vu"} : ${esc(d.ti)}"><svg><use href="#i-check"/></svg></button>
 </article>`};
 const explore=()=>{
@@ -642,7 +643,7 @@ const filters=()=>{
 /* ---------- Fiche d'un titre ---------- */
 let detailId=null;
 const detail=()=>{const d=D.find(x=>x.id===detailId);if(!d)return;const v=!!seen[d.id];
-  $("detail").innerHTML=`<div class="d-hero ${P[d.p][1]}"><div class="tk-meta"><span class="plogo">${P[d.p][0]}</span><span>${kind(d)} · ${d.y}</span>${imdb(d)}</div>
+  $("detail").innerHTML=`<div class="d-hero ${P[d.p][1]}"><div class="tk-meta"><span class="plogo">${pname(d)}</span><span>${kind(d)} · ${d.y}</span>${imdb(d)}</div>
     <h2>${esc(d.ti)}</h2>${d.or?`<p class="o">${esc(d.or)}</p>`:""}</div>
     <div class="d-sec"><h3>Format</h3><p>${esc(d.f)}</p></div>
     <div class="d-sec"><h3>L'histoire</h3><p>${esc(d.pi)}</p></div>
